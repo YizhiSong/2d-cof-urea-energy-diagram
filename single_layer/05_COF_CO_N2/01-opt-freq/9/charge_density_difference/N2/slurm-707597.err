@@ -1,0 +1,5 @@
+real 14.93
+user 174.34
+sys 64.78
+rm: cannot remove '/storage/nas_scr/ys0704/slurm_707597/slurm-*': No such file or directory
+rm: cannot remove '/storage/nas_scr/ys0704/CHE/urea/single_layer/05_COF_CO_N2/01-opt-freq/9/charge_density_difference/N2/slurm_707597': No such file or directory

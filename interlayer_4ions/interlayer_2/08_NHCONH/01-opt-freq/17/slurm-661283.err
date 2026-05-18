@@ -1,0 +1,769 @@
+[file orca_tools/Tool-Parallel/pal1.cpp, line 3337, Process 0]: Error in PAL_fseek
+
+[node013:99845] *** Process received signal ***
+[node013:99845] Signal: Aborted (6)
+[node013:99845] Signal code:  (-6)
+[file orca_tools/Tool-Parallel/pal1.cpp, line 3337, Process 16]: Error in PAL_fseek
+
+[node013:99875] *** Process received signal ***
+[node013:99875] Signal: Aborted (6)
+[node013:99875] Signal code:  (-6)
+[file orca_tools/Tool-Parallel/pal1.cpp, line 3337, Process 35]: Error in PAL_fseek
+
+[node013:99898] *** Process received signal ***
+[node013:99898] Signal: Aborted (6)
+[node013:99898] Signal code:  (-6)
+[node013:99898] [ 0] /lib64/libc.so.6(+0x4e5b0)[0x15553fd015b0]
+[node013:99898] [ 1] /lib64/libc.so.6(gsignal+0x10f)[0x15553fd0152f]
+[node013:99898] [ 2] /lib64/libc.so.6(abort+0x127)[0x15553fcd4e65]
+[node013:99898] [ 3] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z9PAL_Aborti+0x20)[0x155545190020]
+[node013:99898] [ 4] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z9PAL_fseekiP8_IO_FILEli+0x8d)[0x15554519877d]
+[node013:99898] [ 5] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_ZN16TMatrixContainer19SetFilePointerWriteEii+0xce)[0x155544c57e9e]
+[node013:99898] [ 6] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_ZN16TMatrixContainer9AddMatrixIdEEiiiRK10TMatrixSymIT_Ebb+0xbb)[0x155544c6b06b]
+[node013:99898] [ 7] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z27SHARK_DRIVER_FockMatrix_2elR13TORCAPointersR15TSharkInterfacebbddlP10TMatrixSymIdES5_P13TIntegralListP14T3IntegralListlPd+0x345)[0x15554149c445]
+[node013:99898] [ 8] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x49a18b]
+[node013:99898] [ 9] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_ZN12TRAHIterator5SolveEv+0x53c)[0x15554532c60c]
+[node013:99898] [10] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x4863eb]
+[node013:99898] [11] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x485eb8]
+[node013:99898] [12] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x426c67]
+[node013:99898] [13] /lib64/libc.so.6(__libc_start_main+0xe5)[0x15553fced7e5]
+[node013:99898] [14] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x4262a6]
+[node013:99898] *** End of error message ***
+[node013:99845] [ 0] /lib64/libc.so.6(+0x4e5b0)[0x15553fd015b0]
+[node013:99845] [ 1] /lib64/libc.so.6(gsignal+0x10f)[0x15553fd0152f]
+[node013:99845] [ 2] /lib64/libc.so.6(abort+0x127)[0x15553fcd4e65]
+[node013:99845] [ 3] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z9PAL_Aborti+0x20)[0x155545190020]
+[node013:99845] [ 4] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z9PAL_fseekiP8_IO_FILEli+0x8d)[0x15554519877d]
+[node013:99845] [ 5] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_ZN16TMatrixContainer19SetFilePointerWriteEii+0xce)[0x155544c57e9e]
+[node013:99845] [ 6] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_ZN16TMatrixContainer9AddMatrixIdEEiiiRK10TMatrixSymIT_Ebb+0xbb)[0x155544c6b06b]
+[node013:99845] [ 7] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z27SHARK_DRIVER_FockMatrix_2elR13TORCAPointersR15TSharkInterfacebbddlP10TMatrixSymIdES5_P13TIntegralListP14T3IntegralListlPd+0x345)[0x15554149c445]
+[node013:99845] [ 8] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x49a18b]
+[node013:99845] [ 9] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_ZN12TRAHIterator5SolveEv+0x53c)[0x15554532c60c]
+[node013:99845] [10] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x4863eb]
+[node013:99845] [11] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x485eb8]
+[node013:99845] [12] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x426c67]
+[node013:99845] [13] /lib64/libc.so.6(__libc_start_main+0xe5)[0x15553fced7e5]
+[node013:99845] [14] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x4262a6]
+[node013:99845] *** End of error message ***
+[file orca_tools/Tool-Parallel/pal1.cpp, line 3337, Process 1]: Error in PAL_fseek
+
+[node013:99844] *** Process received signal ***
+[node013:99844] Signal: Aborted (6)
+[node013:99844] Signal code:  (-6)
+[node013:99844] [ 0] /lib64/libc.so.6(+0x4e5b0)[0x15553fd015b0]
+[node013:99844] [ 1] /lib64/libc.so.6(gsignal+0x10f)[0x15553fd0152f]
+[node013:99844] [ 2] /lib64/libc.so.6(abort+0x127)[0x15553fcd4e65]
+[node013:99844] [ 3] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z9PAL_Aborti+0x20)[0x155545190020]
+[node013:99844] [ 4] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z9PAL_fseekiP8_IO_FILEli+0x8d)[0x15554519877d]
+[node013:99844] [ 5] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_ZN16TMatrixContainer19SetFilePointerWriteEii+0xce)[0x155544c57e9e]
+[node013:99844] [ 6] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_ZN16TMatrixContainer9AddMatrixIdEEiiiRK10TMatrixSymIT_Ebb+0xbb)[0x155544c6b06b]
+[node013:99844] [ 7] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z27SHARK_DRIVER_FockMatrix_2elR13TORCAPointersR15TSharkInterfacebbddlP10TMatrixSymIdES5_P13TIntegralListP14T3IntegralListlPd+0x345)[0x15554149c445]
+[node013:99844] [ 8] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x49a18b]
+[node013:99844] [ 9] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_ZN12TRAHIterator5SolveEv+0x53c)[0x15554532c60c]
+[node013:99844] [10] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x4863eb]
+[node013:99844] [11] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x485eb8]
+[node013:99844] [12] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x426c67]
+[node013:99844] [13] /lib64/libc.so.6(__libc_start_main+0xe5)[0x15553fced7e5]
+[node013:99844] [14] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x4262a6]
+[node013:99844] *** End of error message ***
+[file orca_tools/Tool-Parallel/pal1.cpp, line 3337, Process 2]: Error in PAL_fseek
+
+[node013:99846] *** Process received signal ***
+[node013:99846] Signal: Aborted (6)
+[node013:99846] Signal code:  (-6)
+[node013:99846] [ 0] /lib64/libc.so.6(+0x4e5b0)[0x15553fd015b0]
+[node013:99846] [ 1] /lib64/libc.so.6(gsignal+0x10f)[0x15553fd0152f]
+[node013:99846] [ 2] /lib64/libc.so.6(abort+0x127)[0x15553fcd4e65]
+[node013:99846] [ 3] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z9PAL_Aborti+0x20)[0x155545190020]
+[node013:99846] [ 4] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z9PAL_fseekiP8_IO_FILEli+0x8d)[0x15554519877d]
+[node013:99846] [ 5] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_ZN16TMatrixContainer19SetFilePointerWriteEii+0xce)[0x155544c57e9e]
+[node013:99846] [ 6] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_ZN16TMatrixContainer9AddMatrixIdEEiiiRK10TMatrixSymIT_Ebb+0xbb)[0x155544c6b06b]
+[node013:99846] [ 7] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z27SHARK_DRIVER_FockMatrix_2elR13TORCAPointersR15TSharkInterfacebbddlP10TMatrixSymIdES5_P13TIntegralListP14T3IntegralListlPd+0x345)[0x15554149c445]
+[node013:99846] [ 8] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x49a18b]
+[node013:99846] [ 9] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_ZN12TRAHIterator5SolveEv+0x53c)[0x15554532c60c]
+[node013:99846] [10] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x4863eb]
+[node013:99846] [11] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x485eb8]
+[node013:99846] [12] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x426c67]
+[node013:99846] [13] /lib64/libc.so.6(__libc_start_main+0xe5)[0x15553fced7e5]
+[node013:99846] [14] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x4262a6]
+[node013:99846] *** End of error message ***
+[file orca_tools/Tool-Parallel/pal1.cpp, line 3337, Process 3]: Error in PAL_fseek
+
+[node013:99847] *** Process received signal ***
+[node013:99847] Signal: Aborted (6)
+[node013:99847] Signal code:  (-6)
+[node013:99847] [ 0] /lib64/libc.so.6(+0x4e5b0)[0x15553fd015b0]
+[node013:99847] [ 1] /lib64/libc.so.6(gsignal+0x10f)[0x15553fd0152f]
+[node013:99847] [ 2] /lib64/libc.so.6(abort+0x127)[0x15553fcd4e65]
+[node013:99847] [ 3] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z9PAL_Aborti+0x20)[0x155545190020]
+[node013:99847] [ 4] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z9PAL_fseekiP8_IO_FILEli+0x8d)[0x15554519877d]
+[node013:99847] [ 5] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_ZN16TMatrixContainer19SetFilePointerWriteEii+0xce)[0x155544c57e9e]
+[node013:99847] [ 6] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_ZN16TMatrixContainer9AddMatrixIdEEiiiRK10TMatrixSymIT_Ebb+0xbb)[0x155544c6b06b]
+[node013:99847] [ 7] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z27SHARK_DRIVER_FockMatrix_2elR13TORCAPointersR15TSharkInterfacebbddlP10TMatrixSymIdES5_P13TIntegralListP14T3IntegralListlPd+0x345)[0x15554149c445]
+[node013:99847] [ 8] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x49a18b]
+[node013:99847] [ 9] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_ZN12TRAHIterator5SolveEv+0x53c)[0x15554532c60c]
+[node013:99847] [10] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x4863eb]
+[node013:99847] [11] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x485eb8]
+[node013:99847] [12] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x426c67]
+[node013:99847] [13] /lib64/libc.so.6(__libc_start_main+0xe5)[0x15553fced7e5]
+[node013:99847] [14] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x4262a6]
+[node013:99847] *** End of error message ***
+[file orca_tools/Tool-Parallel/pal1.cpp, line 3337, Process 4]: Error in PAL_fseek
+
+[node013:99849] *** Process received signal ***
+[node013:99849] Signal: Aborted (6)
+[node013:99849] Signal code:  (-6)
+[node013:99849] [ 0] /lib64/libc.so.6(+0x4e5b0)[0x15553fd015b0]
+[node013:99849] [ 1] /lib64/libc.so.6(gsignal+0x10f)[0x15553fd0152f]
+[node013:99849] [ 2] /lib64/libc.so.6(abort+0x127)[0x15553fcd4e65]
+[node013:99849] [ 3] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z9PAL_Aborti+0x20)[0x155545190020]
+[node013:99849] [ 4] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z9PAL_fseekiP8_IO_FILEli+0x8d)[0x15554519877d]
+[node013:99849] [ 5] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_ZN16TMatrixContainer19SetFilePointerWriteEii+0xce)[0x155544c57e9e]
+[node013:99849] [ 6] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_ZN16TMatrixContainer9AddMatrixIdEEiiiRK10TMatrixSymIT_Ebb+0xbb)[0x155544c6b06b]
+[node013:99849] [ 7] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z27SHARK_DRIVER_FockMatrix_2elR13TORCAPointersR15TSharkInterfacebbddlP10TMatrixSymIdES5_P13TIntegralListP14T3IntegralListlPd+0x345)[0x15554149c445]
+[node013:99849] [ 8] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x49a18b]
+[node013:99849] [ 9] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_ZN12TRAHIterator5SolveEv+0x53c)[0x15554532c60c]
+[node013:99849] [10] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x4863eb]
+[node013:99849] [11] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x485eb8]
+[node013:99849] [12] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x426c67]
+[node013:99849] [13] /lib64/libc.so.6(__libc_start_main+0xe5)[0x15553fced7e5]
+[node013:99849] [14] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x4262a6]
+[node013:99849] *** End of error message ***
+[file orca_tools/Tool-Parallel/pal1.cpp, line 3337, Process 5]: Error in PAL_fseek
+
+[node013:99848] *** Process received signal ***
+[node013:99848] Signal: Aborted (6)
+[node013:99848] Signal code:  (-6)
+[node013:99848] [ 0] /lib64/libc.so.6(+0x4e5b0)[0x15553fd015b0]
+[node013:99848] [ 1] /lib64/libc.so.6(gsignal+0x10f)[0x15553fd0152f]
+[node013:99848] [ 2] /lib64/libc.so.6(abort+0x127)[0x15553fcd4e65]
+[node013:99848] [ 3] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z9PAL_Aborti+0x20)[0x155545190020]
+[node013:99848] [ 4] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z9PAL_fseekiP8_IO_FILEli+0x8d)[0x15554519877d]
+[node013:99848] [ 5] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_ZN16TMatrixContainer19SetFilePointerWriteEii+0xce)[0x155544c57e9e]
+[node013:99848] [ 6] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_ZN16TMatrixContainer9AddMatrixIdEEiiiRK10TMatrixSymIT_Ebb+0xbb)[0x155544c6b06b]
+[node013:99848] [ 7] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z27SHARK_DRIVER_FockMatrix_2elR13TORCAPointersR15TSharkInterfacebbddlP10TMatrixSymIdES5_P13TIntegralListP14T3IntegralListlPd+0x345)[0x15554149c445]
+[node013:99848] [ 8] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x49a18b]
+[node013:99848] [ 9] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_ZN12TRAHIterator5SolveEv+0x53c)[0x15554532c60c]
+[node013:99848] [10] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x4863eb]
+[node013:99848] [11] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x485eb8]
+[node013:99848] [12] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x426c67]
+[node013:99848] [13] /lib64/libc.so.6(__libc_start_main+0xe5)[0x15553fced7e5]
+[node013:99848] [14] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x4262a6]
+[node013:99848] *** End of error message ***
+[file orca_tools/Tool-Parallel/pal1.cpp, line 3337, Process 6]: Error in PAL_fseek
+
+[node013:99850] *** Process received signal ***
+[node013:99850] Signal: Aborted (6)
+[node013:99850] Signal code:  (-6)
+[node013:99850] [ 0] /lib64/libc.so.6(+0x4e5b0)[0x15553fd015b0]
+[node013:99850] [ 1] /lib64/libc.so.6(gsignal+0x10f)[0x15553fd0152f]
+[node013:99850] [ 2] /lib64/libc.so.6(abort+0x127)[0x15553fcd4e65]
+[node013:99850] [ 3] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z9PAL_Aborti+0x20)[0x155545190020]
+[node013:99850] [ 4] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z9PAL_fseekiP8_IO_FILEli+0x8d)[0x15554519877d]
+[node013:99850] [ 5] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_ZN16TMatrixContainer19SetFilePointerWriteEii+0xce)[0x155544c57e9e]
+[node013:99850] [ 6] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_ZN16TMatrixContainer9AddMatrixIdEEiiiRK10TMatrixSymIT_Ebb+0xbb)[0x155544c6b06b]
+[node013:99850] [ 7] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z27SHARK_DRIVER_FockMatrix_2elR13TORCAPointersR15TSharkInterfacebbddlP10TMatrixSymIdES5_P13TIntegralListP14T3IntegralListlPd+0x345)[0x15554149c445]
+[node013:99850] [ 8] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x49a18b]
+[node013:99850] [ 9] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_ZN12TRAHIterator5SolveEv+0x53c)[0x15554532c60c]
+[node013:99850] [10] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x4863eb]
+[node013:99850] [11] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x485eb8]
+[node013:99850] [12] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x426c67]
+[node013:99850] [13] /lib64/libc.so.6(__libc_start_main+0xe5)[0x15553fced7e5]
+[node013:99850] [14] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x4262a6]
+[node013:99850] *** End of error message ***
+[file orca_tools/Tool-Parallel/pal1.cpp, line 3337, Process 7]: Error in PAL_fseek
+
+[node013:99851] *** Process received signal ***
+[node013:99851] Signal: Aborted (6)
+[node013:99851] Signal code:  (-6)
+[node013:99851] [ 0] /lib64/libc.so.6(+0x4e5b0)[0x15553fd015b0]
+[node013:99851] [ 1] /lib64/libc.so.6(gsignal+0x10f)[0x15553fd0152f]
+[node013:99851] [ 2] /lib64/libc.so.6(abort+0x127)[0x15553fcd4e65]
+[node013:99851] [ 3] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z9PAL_Aborti+0x20)[0x155545190020]
+[node013:99851] [ 4] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z9PAL_fseekiP8_IO_FILEli+0x8d)[0x15554519877d]
+[node013:99851] [ 5] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_ZN16TMatrixContainer19SetFilePointerWriteEii+0xce)[0x155544c57e9e]
+[node013:99851] [ 6] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_ZN16TMatrixContainer9AddMatrixIdEEiiiRK10TMatrixSymIT_Ebb+0xbb)[0x155544c6b06b]
+[node013:99851] [ 7] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z27SHARK_DRIVER_FockMatrix_2elR13TORCAPointersR15TSharkInterfacebbddlP10TMatrixSymIdES5_P13TIntegralListP14T3IntegralListlPd+0x345)[0x15554149c445]
+[node013:99851] [ 8] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x49a18b]
+[node013:99851] [ 9] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_ZN12TRAHIterator5SolveEv+0x53c)[0x15554532c60c]
+[node013:99851] [10] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x4863eb]
+[node013:99851] [11] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x485eb8]
+[node013:99851] [12] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x426c67]
+[node013:99851] [13] /lib64/libc.so.6(__libc_start_main+0xe5)[0x15553fced7e5]
+[node013:99851] [14] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x4262a6]
+[node013:99851] *** End of error message ***
+[file orca_tools/Tool-Parallel/pal1.cpp, line 3337, Process 8]: Error in PAL_fseek
+
+[node013:99853] *** Process received signal ***
+[node013:99853] Signal: Aborted (6)
+[node013:99853] Signal code:  (-6)
+[node013:99853] [ 0] /lib64/libc.so.6(+0x4e5b0)[0x15553fd015b0]
+[node013:99853] [ 1] /lib64/libc.so.6(gsignal+0x10f)[0x15553fd0152f]
+[node013:99853] [ 2] /lib64/libc.so.6(abort+0x127)[0x15553fcd4e65]
+[node013:99853] [ 3] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z9PAL_Aborti+0x20)[0x155545190020]
+[node013:99853] [ 4] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z9PAL_fseekiP8_IO_FILEli+0x8d)[0x15554519877d]
+[node013:99853] [ 5] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_ZN16TMatrixContainer19SetFilePointerWriteEii+0xce)[0x155544c57e9e]
+[node013:99853] [ 6] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_ZN16TMatrixContainer9AddMatrixIdEEiiiRK10TMatrixSymIT_Ebb+0xbb)[0x155544c6b06b]
+[node013:99853] [ 7] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z27SHARK_DRIVER_FockMatrix_2elR13TORCAPointersR15TSharkInterfacebbddlP10TMatrixSymIdES5_P13TIntegralListP14T3IntegralListlPd+0x345)[0x15554149c445]
+[node013:99853] [ 8] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x49a18b]
+[node013:99853] [ 9] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_ZN12TRAHIterator5SolveEv+0x53c)[0x15554532c60c]
+[node013:99853] [10] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x4863eb]
+[node013:99853] [11] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x485eb8]
+[node013:99853] [12] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x426c67]
+[node013:99853] [13] /lib64/libc.so.6(__libc_start_main+0xe5)[0x15553fced7e5]
+[node013:99853] [14] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x4262a6]
+[node013:99853] *** End of error message ***
+[file orca_tools/Tool-Parallel/pal1.cpp, line 3337, Process 9]: Error in PAL_fseek
+
+[node013:99852] *** Process received signal ***
+[node013:99852] Signal: Aborted (6)
+[node013:99852] Signal code:  (-6)
+[node013:99852] [ 0] /lib64/libc.so.6(+0x4e5b0)[0x15553fd015b0]
+[node013:99852] [ 1] /lib64/libc.so.6(gsignal+0x10f)[0x15553fd0152f]
+[node013:99852] [ 2] /lib64/libc.so.6(abort+0x127)[0x15553fcd4e65]
+[node013:99852] [ 3] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z9PAL_Aborti+0x20)[0x155545190020]
+[node013:99852] [ 4] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z9PAL_fseekiP8_IO_FILEli+0x8d)[0x15554519877d]
+[node013:99852] [ 5] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_ZN16TMatrixContainer19SetFilePointerWriteEii+0xce)[0x155544c57e9e]
+[node013:99852] [ 6] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_ZN16TMatrixContainer9AddMatrixIdEEiiiRK10TMatrixSymIT_Ebb+0xbb)[0x155544c6b06b]
+[node013:99852] [ 7] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z27SHARK_DRIVER_FockMatrix_2elR13TORCAPointersR15TSharkInterfacebbddlP10TMatrixSymIdES5_P13TIntegralListP14T3IntegralListlPd+0x345)[0x15554149c445]
+[node013:99852] [ 8] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x49a18b]
+[node013:99852] [ 9] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_ZN12TRAHIterator5SolveEv+0x53c)[0x15554532c60c]
+[node013:99852] [10] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x4863eb]
+[node013:99852] [11] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x485eb8]
+[node013:99852] [12] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x426c67]
+[node013:99852] [13] /lib64/libc.so.6(__libc_start_main+0xe5)[0x15553fced7e5]
+[node013:99852] [14] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x4262a6]
+[node013:99852] *** End of error message ***
+[file orca_tools/Tool-Parallel/pal1.cpp, line 3337, Process 10]: Error in PAL_fseek
+
+[node013:99854] *** Process received signal ***
+[node013:99854] Signal: Aborted (6)
+[node013:99854] Signal code:  (-6)
+[node013:99854] [ 0] /lib64/libc.so.6(+0x4e5b0)[0x15553fd015b0]
+[node013:99854] [ 1] /lib64/libc.so.6(gsignal+0x10f)[0x15553fd0152f]
+[node013:99854] [ 2] /lib64/libc.so.6(abort+0x127)[0x15553fcd4e65]
+[node013:99854] [ 3] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z9PAL_Aborti+0x20)[0x155545190020]
+[node013:99854] [ 4] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z9PAL_fseekiP8_IO_FILEli+0x8d)[0x15554519877d]
+[node013:99854] [ 5] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_ZN16TMatrixContainer19SetFilePointerWriteEii+0xce)[0x155544c57e9e]
+[node013:99854] [ 6] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_ZN16TMatrixContainer9AddMatrixIdEEiiiRK10TMatrixSymIT_Ebb+0xbb)[0x155544c6b06b]
+[node013:99854] [ 7] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z27SHARK_DRIVER_FockMatrix_2elR13TORCAPointersR15TSharkInterfacebbddlP10TMatrixSymIdES5_P13TIntegralListP14T3IntegralListlPd+0x345)[0x15554149c445]
+[node013:99854] [ 8] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x49a18b]
+[node013:99854] [ 9] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_ZN12TRAHIterator5SolveEv+0x53c)[0x15554532c60c]
+[node013:99854] [10] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x4863eb]
+[node013:99854] [11] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x485eb8]
+[node013:99854] [12] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x426c67]
+[node013:99854] [13] /lib64/libc.so.6(__libc_start_main+0xe5)[0x15553fced7e5]
+[node013:99854] [14] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x4262a6]
+[node013:99854] *** End of error message ***
+[file orca_tools/Tool-Parallel/pal1.cpp, line 3337, Process 11]: Error in PAL_fseek
+
+[node013:99855] *** Process received signal ***
+[node013:99855] Signal: Aborted (6)
+[node013:99855] Signal code:  (-6)
+[node013:99855] [ 0] /lib64/libc.so.6(+0x4e5b0)[0x15553fd015b0]
+[node013:99855] [ 1] /lib64/libc.so.6(gsignal+0x10f)[0x15553fd0152f]
+[node013:99855] [ 2] /lib64/libc.so.6(abort+0x127)[0x15553fcd4e65]
+[node013:99855] [ 3] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z9PAL_Aborti+0x20)[0x155545190020]
+[node013:99855] [ 4] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z9PAL_fseekiP8_IO_FILEli+0x8d)[0x15554519877d]
+[node013:99855] [ 5] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_ZN16TMatrixContainer19SetFilePointerWriteEii+0xce)[0x155544c57e9e]
+[node013:99855] [ 6] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_ZN16TMatrixContainer9AddMatrixIdEEiiiRK10TMatrixSymIT_Ebb+0xbb)[0x155544c6b06b]
+[node013:99855] [ 7] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z27SHARK_DRIVER_FockMatrix_2elR13TORCAPointersR15TSharkInterfacebbddlP10TMatrixSymIdES5_P13TIntegralListP14T3IntegralListlPd+0x345)[0x15554149c445]
+[node013:99855] [ 8] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x49a18b]
+[node013:99855] [ 9] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_ZN12TRAHIterator5SolveEv+0x53c)[0x15554532c60c]
+[node013:99855] [10] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x4863eb]
+[node013:99855] [11] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x485eb8]
+[node013:99855] [12] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x426c67]
+[node013:99855] [13] /lib64/libc.so.6(__libc_start_main+0xe5)[0x15553fced7e5]
+[node013:99855] [14] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x4262a6]
+[node013:99855] *** End of error message ***
+[file orca_tools/Tool-Parallel/pal1.cpp, line 3337, Process 12]: Error in PAL_fseek
+
+[node013:99869] *** Process received signal ***
+[node013:99869] Signal: Aborted (6)
+[node013:99869] Signal code:  (-6)
+[node013:99869] [ 0] /lib64/libc.so.6(+0x4e5b0)[0x15553fd015b0]
+[node013:99869] [ 1] /lib64/libc.so.6(gsignal+0x10f)[0x15553fd0152f]
+[node013:99869] [ 2] /lib64/libc.so.6(abort+0x127)[0x15553fcd4e65]
+[node013:99869] [ 3] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z9PAL_Aborti+0x20)[0x155545190020]
+[node013:99869] [ 4] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z9PAL_fseekiP8_IO_FILEli+0x8d)[0x15554519877d]
+[node013:99869] [ 5] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_ZN16TMatrixContainer19SetFilePointerWriteEii+0xce)[0x155544c57e9e]
+[node013:99869] [ 6] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_ZN16TMatrixContainer9AddMatrixIdEEiiiRK10TMatrixSymIT_Ebb+0xbb)[0x155544c6b06b]
+[node013:99869] [ 7] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z27SHARK_DRIVER_FockMatrix_2elR13TORCAPointersR15TSharkInterfacebbddlP10TMatrixSymIdES5_P13TIntegralListP14T3IntegralListlPd+0x345)[0x15554149c445]
+[node013:99869] [ 8] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x49a18b]
+[node013:99869] [ 9] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_ZN12TRAHIterator5SolveEv+0x53c)[0x15554532c60c]
+[node013:99869] [10] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x4863eb]
+[node013:99869] [11] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x485eb8]
+[node013:99869] [12] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x426c67]
+[node013:99869] [13] /lib64/libc.so.6(__libc_start_main+0xe5)[0x15553fced7e5]
+[node013:99869] [14] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x4262a6]
+[node013:99869] *** End of error message ***
+[file orca_tools/Tool-Parallel/pal1.cpp, line 3337, Process 13]: Error in PAL_fseek
+
+[node013:99865] *** Process received signal ***
+[node013:99865] Signal: Aborted (6)
+[node013:99865] Signal code:  (-6)
+[node013:99865] [ 0] /lib64/libc.so.6(+0x4e5b0)[0x15553fd015b0]
+[node013:99865] [ 1] /lib64/libc.so.6(gsignal+0x10f)[0x15553fd0152f]
+[node013:99865] [ 2] /lib64/libc.so.6(abort+0x127)[0x15553fcd4e65]
+[node013:99865] [ 3] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z9PAL_Aborti+0x20)[0x155545190020]
+[node013:99865] [ 4] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z9PAL_fseekiP8_IO_FILEli+0x8d)[0x15554519877d]
+[node013:99865] [ 5] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_ZN16TMatrixContainer19SetFilePointerWriteEii+0xce)[0x155544c57e9e]
+[node013:99865] [ 6] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_ZN16TMatrixContainer9AddMatrixIdEEiiiRK10TMatrixSymIT_Ebb+0xbb)[0x155544c6b06b]
+[node013:99865] [ 7] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z27SHARK_DRIVER_FockMatrix_2elR13TORCAPointersR15TSharkInterfacebbddlP10TMatrixSymIdES5_P13TIntegralListP14T3IntegralListlPd+0x345)[0x15554149c445]
+[node013:99865] [ 8] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x49a18b]
+[node013:99865] [ 9] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_ZN12TRAHIterator5SolveEv+0x53c)[0x15554532c60c]
+[node013:99865] [10] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x4863eb]
+[node013:99865] [11] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x485eb8]
+[node013:99865] [12] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x426c67]
+[node013:99865] [13] /lib64/libc.so.6(__libc_start_main+0xe5)[0x15553fced7e5]
+[node013:99865] [14] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x4262a6]
+[node013:99865] *** End of error message ***
+[file orca_tools/Tool-Parallel/pal1.cpp, line 3337, Process 14]: Error in PAL_fseek
+
+[node013:99866] *** Process received signal ***
+[node013:99866] Signal: Aborted (6)
+[node013:99866] Signal code:  (-6)
+[node013:99866] [ 0] /lib64/libc.so.6(+0x4e5b0)[0x15553fd015b0]
+[node013:99866] [ 1] /lib64/libc.so.6(gsignal+0x10f)[0x15553fd0152f]
+[node013:99866] [ 2] /lib64/libc.so.6(abort+0x127)[0x15553fcd4e65]
+[node013:99866] [ 3] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z9PAL_Aborti+0x20)[0x155545190020]
+[node013:99866] [ 4] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z9PAL_fseekiP8_IO_FILEli+0x8d)[0x15554519877d]
+[node013:99866] [ 5] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_ZN16TMatrixContainer19SetFilePointerWriteEii+0xce)[0x155544c57e9e]
+[node013:99866] [ 6] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_ZN16TMatrixContainer9AddMatrixIdEEiiiRK10TMatrixSymIT_Ebb+0xbb)[0x155544c6b06b]
+[node013:99866] [ 7] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z27SHARK_DRIVER_FockMatrix_2elR13TORCAPointersR15TSharkInterfacebbddlP10TMatrixSymIdES5_P13TIntegralListP14T3IntegralListlPd+0x345)[0x15554149c445]
+[node013:99866] [ 8] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x49a18b]
+[node013:99866] [ 9] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_ZN12TRAHIterator5SolveEv+0x53c)[0x15554532c60c]
+[node013:99866] [10] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x4863eb]
+[node013:99866] [11] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x485eb8]
+[node013:99866] [12] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x426c67]
+[node013:99866] [13] /lib64/libc.so.6(__libc_start_main+0xe5)[0x15553fced7e5]
+[node013:99866] [14] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x4262a6]
+[node013:99866] *** End of error message ***
+[file orca_tools/Tool-Parallel/pal1.cpp, line 3337, Process 15]: Error in PAL_fseek
+
+[node013:99864] *** Process received signal ***
+[node013:99864] Signal: Aborted (6)
+[node013:99864] Signal code:  (-6)
+[node013:99864] [ 0] /lib64/libc.so.6(+0x4e5b0)[0x15553fd015b0]
+[node013:99864] [ 1] /lib64/libc.so.6(gsignal+0x10f)[0x15553fd0152f]
+[node013:99864] [ 2] /lib64/libc.so.6(abort+0x127)[0x15553fcd4e65]
+[node013:99864] [ 3] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z9PAL_Aborti+0x20)[0x155545190020]
+[node013:99864] [ 4] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z9PAL_fseekiP8_IO_FILEli+0x8d)[0x15554519877d]
+[node013:99864] [ 5] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_ZN16TMatrixContainer19SetFilePointerWriteEii+0xce)[0x155544c57e9e]
+[node013:99864] [ 6] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_ZN16TMatrixContainer9AddMatrixIdEEiiiRK10TMatrixSymIT_Ebb+0xbb)[0x155544c6b06b]
+[node013:99864] [ 7] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z27SHARK_DRIVER_FockMatrix_2elR13TORCAPointersR15TSharkInterfacebbddlP10TMatrixSymIdES5_P13TIntegralListP14T3IntegralListlPd+0x345)[0x15554149c445]
+[node013:99864] [ 8] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x49a18b]
+[node013:99864] [ 9] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_ZN12TRAHIterator5SolveEv+0x53c)[0x15554532c60c]
+[node013:99864] [10] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x4863eb]
+[node013:99864] [11] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x485eb8]
+[node013:99864] [12] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x426c67]
+[node013:99864] [13] /lib64/libc.so.6(__libc_start_main+0xe5)[0x15553fced7e5]
+[node013:99864] [14] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x4262a6]
+[node013:99864] *** End of error message ***
+[file orca_tools/Tool-Parallel/pal1.cpp, line 3337, Process 17]: Error in PAL_fseek
+
+[node013:99873] *** Process received signal ***
+[node013:99873] Signal: Aborted (6)
+[node013:99873] Signal code:  (-6)
+[node013:99873] [ 0] /lib64/libc.so.6(+0x4e5b0)[0x15553fd015b0]
+[node013:99873] [ 1] /lib64/libc.so.6(gsignal+0x10f)[0x15553fd0152f]
+[node013:99873] [ 2] /lib64/libc.so.6(abort+0x127)[0x15553fcd4e65]
+[node013:99873] [ 3] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z9PAL_Aborti+0x20)[0x155545190020]
+[node013:99873] [ 4] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z9PAL_fseekiP8_IO_FILEli+0x8d)[0x15554519877d]
+[node013:99873] [ 5] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_ZN16TMatrixContainer19SetFilePointerWriteEii+0xce)[0x155544c57e9e]
+[node013:99873] [ 6] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_ZN16TMatrixContainer9AddMatrixIdEEiiiRK10TMatrixSymIT_Ebb+0xbb)[0x155544c6b06b]
+[node013:99873] [ 7] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z27SHARK_DRIVER_FockMatrix_2elR13TORCAPointersR15TSharkInterfacebbddlP10TMatrixSymIdES5_P13TIntegralListP14T3IntegralListlPd+0x345)[0x15554149c445]
+[node013:99873] [ 8] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x49a18b]
+[node013:99873] [ 9] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_ZN12TRAHIterator5SolveEv+0x53c)[0x15554532c60c]
+[node013:99873] [10] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x4863eb]
+[node013:99873] [11] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x485eb8]
+[node013:99873] [12] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x426c67]
+[node013:99873] [13] /lib64/libc.so.6(__libc_start_main+0xe5)[0x15553fced7e5]
+[node013:99873] [14] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x4262a6]
+[node013:99873] *** End of error message ***
+[file orca_tools/Tool-Parallel/pal1.cpp, line 3337, Process 18]: Error in PAL_fseek
+
+[node013:99874] *** Process received signal ***
+[node013:99874] Signal: Aborted (6)
+[node013:99874] Signal code:  (-6)
+[node013:99874] [ 0] /lib64/libc.so.6(+0x4e5b0)[0x15553fd015b0]
+[node013:99874] [ 1] /lib64/libc.so.6(gsignal+0x10f)[0x15553fd0152f]
+[node013:99874] [ 2] /lib64/libc.so.6(abort+0x127)[0x15553fcd4e65]
+[node013:99874] [ 3] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z9PAL_Aborti+0x20)[0x155545190020]
+[node013:99874] [ 4] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z9PAL_fseekiP8_IO_FILEli+0x8d)[0x15554519877d]
+[node013:99874] [ 5] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_ZN16TMatrixContainer19SetFilePointerWriteEii+0xce)[0x155544c57e9e]
+[node013:99874] [ 6] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_ZN16TMatrixContainer9AddMatrixIdEEiiiRK10TMatrixSymIT_Ebb+0xbb)[0x155544c6b06b]
+[node013:99874] [ 7] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z27SHARK_DRIVER_FockMatrix_2elR13TORCAPointersR15TSharkInterfacebbddlP10TMatrixSymIdES5_P13TIntegralListP14T3IntegralListlPd+0x345)[0x15554149c445]
+[node013:99874] [ 8] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x49a18b]
+[node013:99874] [ 9] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_ZN12TRAHIterator5SolveEv+0x53c)[0x15554532c60c]
+[node013:99874] [10] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x4863eb]
+[node013:99874] [11] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x485eb8]
+[node013:99874] [12] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x426c67]
+[node013:99874] [13] /lib64/libc.so.6(__libc_start_main+0xe5)[0x15553fced7e5]
+[node013:99874] [14] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x4262a6]
+[node013:99874] *** End of error message ***
+[file orca_tools/Tool-Parallel/pal1.cpp, line 3337, Process 19]: Error in PAL_fseek
+
+[node013:99871] *** Process received signal ***
+[node013:99871] Signal: Aborted (6)
+[node013:99871] Signal code:  (-6)
+[node013:99871] [ 0] /lib64/libc.so.6(+0x4e5b0)[0x15553fd015b0]
+[node013:99871] [ 1] /lib64/libc.so.6(gsignal+0x10f)[0x15553fd0152f]
+[node013:99871] [ 2] /lib64/libc.so.6(abort+0x127)[0x15553fcd4e65]
+[node013:99871] [ 3] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z9PAL_Aborti+0x20)[0x155545190020]
+[node013:99871] [ 4] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z9PAL_fseekiP8_IO_FILEli+0x8d)[0x15554519877d]
+[node013:99871] [ 5] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_ZN16TMatrixContainer19SetFilePointerWriteEii+0xce)[0x155544c57e9e]
+[node013:99871] [ 6] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_ZN16TMatrixContainer9AddMatrixIdEEiiiRK10TMatrixSymIT_Ebb+0xbb)[0x155544c6b06b]
+[node013:99871] [ 7] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z27SHARK_DRIVER_FockMatrix_2elR13TORCAPointersR15TSharkInterfacebbddlP10TMatrixSymIdES5_P13TIntegralListP14T3IntegralListlPd+0x345)[0x15554149c445]
+[node013:99871] [ 8] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x49a18b]
+[node013:99871] [ 9] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_ZN12TRAHIterator5SolveEv+0x53c)[0x15554532c60c]
+[node013:99871] [10] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x4863eb]
+[node013:99871] [11] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x485eb8]
+[node013:99871] [12] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x426c67]
+[node013:99871] [13] /lib64/libc.so.6(__libc_start_main+0xe5)[0x15553fced7e5]
+[node013:99871] [14] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x4262a6]
+[node013:99871] *** End of error message ***
+[file orca_tools/Tool-Parallel/pal1.cpp, line 3337, Process 20]: Error in PAL_fseek
+
+[node013:99883] *** Process received signal ***
+[node013:99883] Signal: Aborted (6)
+[node013:99883] Signal code:  (-6)
+[node013:99883] [ 0] /lib64/libc.so.6(+0x4e5b0)[0x15553fd015b0]
+[node013:99883] [ 1] /lib64/libc.so.6(gsignal+0x10f)[0x15553fd0152f]
+[node013:99883] [ 2] /lib64/libc.so.6(abort+0x127)[0x15553fcd4e65]
+[node013:99883] [ 3] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z9PAL_Aborti+0x20)[0x155545190020]
+[node013:99883] [ 4] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z9PAL_fseekiP8_IO_FILEli+0x8d)[0x15554519877d]
+[node013:99883] [ 5] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_ZN16TMatrixContainer19SetFilePointerWriteEii+0xce)[0x155544c57e9e]
+[node013:99883] [ 6] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_ZN16TMatrixContainer9AddMatrixIdEEiiiRK10TMatrixSymIT_Ebb+0xbb)[0x155544c6b06b]
+[node013:99883] [ 7] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z27SHARK_DRIVER_FockMatrix_2elR13TORCAPointersR15TSharkInterfacebbddlP10TMatrixSymIdES5_P13TIntegralListP14T3IntegralListlPd+0x345)[0x15554149c445]
+[node013:99883] [ 8] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x49a18b]
+[node013:99883] [ 9] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_ZN12TRAHIterator5SolveEv+0x53c)[0x15554532c60c]
+[node013:99883] [10] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x4863eb]
+[node013:99883] [11] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x485eb8]
+[node013:99883] [12] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x426c67]
+[node013:99883] [13] /lib64/libc.so.6(__libc_start_main+0xe5)[0x15553fced7e5]
+[node013:99883] [14] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x4262a6]
+[node013:99883] *** End of error message ***
+[file orca_tools/Tool-Parallel/pal1.cpp, line 3337, Process 21]: Error in PAL_fseek
+
+[node013:99876] *** Process received signal ***
+[node013:99876] Signal: Aborted (6)
+[node013:99876] Signal code:  (-6)
+[node013:99876] [ 0] /lib64/libc.so.6(+0x4e5b0)[0x15553fd015b0]
+[node013:99876] [ 1] /lib64/libc.so.6(gsignal+0x10f)[0x15553fd0152f]
+[node013:99876] [ 2] /lib64/libc.so.6(abort+0x127)[0x15553fcd4e65]
+[node013:99876] [ 3] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z9PAL_Aborti+0x20)[0x155545190020]
+[node013:99876] [ 4] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z9PAL_fseekiP8_IO_FILEli+0x8d)[0x15554519877d]
+[node013:99876] [ 5] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_ZN16TMatrixContainer19SetFilePointerWriteEii+0xce)[0x155544c57e9e]
+[node013:99876] [ 6] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_ZN16TMatrixContainer9AddMatrixIdEEiiiRK10TMatrixSymIT_Ebb+0xbb)[0x155544c6b06b]
+[node013:99876] [ 7] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z27SHARK_DRIVER_FockMatrix_2elR13TORCAPointersR15TSharkInterfacebbddlP10TMatrixSymIdES5_P13TIntegralListP14T3IntegralListlPd+0x345)[0x15554149c445]
+[node013:99876] [ 8] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x49a18b]
+[node013:99876] [ 9] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_ZN12TRAHIterator5SolveEv+0x53c)[0x15554532c60c]
+[node013:99876] [10] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x4863eb]
+[node013:99876] [11] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x485eb8]
+[node013:99876] [12] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x426c67]
+[node013:99876] [13] /lib64/libc.so.6(__libc_start_main+0xe5)[0x15553fced7e5]
+[node013:99876] [14] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x4262a6]
+[node013:99876] *** End of error message ***
+[file orca_tools/Tool-Parallel/pal1.cpp, line 3337, Process 22]: Error in PAL_fseek
+
+[node013:99878] *** Process received signal ***
+[node013:99878] Signal: Aborted (6)
+[node013:99878] Signal code:  (-6)
+[node013:99878] [ 0] /lib64/libc.so.6(+0x4e5b0)[0x15553fd015b0]
+[node013:99878] [ 1] /lib64/libc.so.6(gsignal+0x10f)[0x15553fd0152f]
+[node013:99878] [ 2] /lib64/libc.so.6(abort+0x127)[0x15553fcd4e65]
+[node013:99878] [ 3] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z9PAL_Aborti+0x20)[0x155545190020]
+[node013:99878] [ 4] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z9PAL_fseekiP8_IO_FILEli+0x8d)[0x15554519877d]
+[node013:99878] [ 5] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_ZN16TMatrixContainer19SetFilePointerWriteEii+0xce)[0x155544c57e9e]
+[node013:99878] [ 6] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_ZN16TMatrixContainer9AddMatrixIdEEiiiRK10TMatrixSymIT_Ebb+0xbb)[0x155544c6b06b]
+[node013:99878] [ 7] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z27SHARK_DRIVER_FockMatrix_2elR13TORCAPointersR15TSharkInterfacebbddlP10TMatrixSymIdES5_P13TIntegralListP14T3IntegralListlPd+0x345)[0x15554149c445]
+[node013:99878] [ 8] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x49a18b]
+[node013:99878] [ 9] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_ZN12TRAHIterator5SolveEv+0x53c)[0x15554532c60c]
+[node013:99878] [10] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x4863eb]
+[node013:99878] [11] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x485eb8]
+[node013:99878] [12] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x426c67]
+[node013:99878] [13] /lib64/libc.so.6(__libc_start_main+0xe5)[0x15553fced7e5]
+[node013:99878] [14] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x4262a6]
+[node013:99878] *** End of error message ***
+[file orca_tools/Tool-Parallel/pal1.cpp, line 3337, Process 23]: Error in PAL_fseek
+
+[node013:99877] *** Process received signal ***
+[node013:99877] Signal: Aborted (6)
+[node013:99877] Signal code:  (-6)
+[node013:99877] [ 0] /lib64/libc.so.6(+0x4e5b0)[0x15553fd015b0]
+[node013:99877] [ 1] /lib64/libc.so.6(gsignal+0x10f)[0x15553fd0152f]
+[node013:99877] [ 2] /lib64/libc.so.6(abort+0x127)[0x15553fcd4e65]
+[node013:99877] [ 3] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z9PAL_Aborti+0x20)[0x155545190020]
+[node013:99877] [ 4] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z9PAL_fseekiP8_IO_FILEli+0x8d)[0x15554519877d]
+[node013:99877] [ 5] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_ZN16TMatrixContainer19SetFilePointerWriteEii+0xce)[0x155544c57e9e]
+[node013:99877] [ 6] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_ZN16TMatrixContainer9AddMatrixIdEEiiiRK10TMatrixSymIT_Ebb+0xbb)[0x155544c6b06b]
+[node013:99877] [ 7] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z27SHARK_DRIVER_FockMatrix_2elR13TORCAPointersR15TSharkInterfacebbddlP10TMatrixSymIdES5_P13TIntegralListP14T3IntegralListlPd+0x345)[0x15554149c445]
+[node013:99877] [ 8] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x49a18b]
+[node013:99877] [ 9] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_ZN12TRAHIterator5SolveEv+0x53c)[0x15554532c60c]
+[node013:99877] [10] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x4863eb]
+[node013:99877] [11] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x485eb8]
+[node013:99877] [12] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x426c67]
+[node013:99877] [13] /lib64/libc.so.6(__libc_start_main+0xe5)[0x15553fced7e5]
+[node013:99877] [14] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x4262a6]
+[node013:99877] *** End of error message ***
+[file orca_tools/Tool-Parallel/pal1.cpp, line 3337, Process 24]: Error in PAL_fseek
+
+[node013:99887] *** Process received signal ***
+[node013:99887] Signal: Aborted (6)
+[node013:99887] Signal code:  (-6)
+[node013:99887] [ 0] /lib64/libc.so.6(+0x4e5b0)[0x15553fd015b0]
+[node013:99887] [ 1] /lib64/libc.so.6(gsignal+0x10f)[0x15553fd0152f]
+[node013:99887] [ 2] /lib64/libc.so.6(abort+0x127)[0x15553fcd4e65]
+[node013:99887] [ 3] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z9PAL_Aborti+0x20)[0x155545190020]
+[node013:99887] [ 4] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z9PAL_fseekiP8_IO_FILEli+0x8d)[0x15554519877d]
+[node013:99887] [ 5] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_ZN16TMatrixContainer19SetFilePointerWriteEii+0xce)[0x155544c57e9e]
+[node013:99887] [ 6] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_ZN16TMatrixContainer9AddMatrixIdEEiiiRK10TMatrixSymIT_Ebb+0xbb)[0x155544c6b06b]
+[node013:99887] [ 7] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z27SHARK_DRIVER_FockMatrix_2elR13TORCAPointersR15TSharkInterfacebbddlP10TMatrixSymIdES5_P13TIntegralListP14T3IntegralListlPd+0x345)[0x15554149c445]
+[node013:99887] [ 8] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x49a18b]
+[node013:99887] [ 9] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_ZN12TRAHIterator5SolveEv+0x53c)[0x15554532c60c]
+[node013:99887] [10] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x4863eb]
+[node013:99887] [11] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x485eb8]
+[node013:99887] [12] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x426c67]
+[node013:99887] [13] /lib64/libc.so.6(__libc_start_main+0xe5)[0x15553fced7e5]
+[node013:99887] [14] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x4262a6]
+[node013:99887] *** End of error message ***
+[file orca_tools/Tool-Parallel/pal1.cpp, line 3337, Process 25]: Error in PAL_fseek
+
+[node013:99885] *** Process received signal ***
+[node013:99885] Signal: Aborted (6)
+[node013:99885] Signal code:  (-6)
+[node013:99885] [ 0] /lib64/libc.so.6(+0x4e5b0)[0x15553fd015b0]
+[node013:99885] [ 1] /lib64/libc.so.6(gsignal+0x10f)[0x15553fd0152f]
+[node013:99885] [ 2] /lib64/libc.so.6(abort+0x127)[0x15553fcd4e65]
+[node013:99885] [ 3] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z9PAL_Aborti+0x20)[0x155545190020]
+[node013:99885] [ 4] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z9PAL_fseekiP8_IO_FILEli+0x8d)[0x15554519877d]
+[node013:99885] [ 5] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_ZN16TMatrixContainer19SetFilePointerWriteEii+0xce)[0x155544c57e9e]
+[node013:99885] [ 6] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_ZN16TMatrixContainer9AddMatrixIdEEiiiRK10TMatrixSymIT_Ebb+0xbb)[0x155544c6b06b]
+[node013:99885] [ 7] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z27SHARK_DRIVER_FockMatrix_2elR13TORCAPointersR15TSharkInterfacebbddlP10TMatrixSymIdES5_P13TIntegralListP14T3IntegralListlPd+0x345)[0x15554149c445]
+[node013:99885] [ 8] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x49a18b]
+[node013:99885] [ 9] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_ZN12TRAHIterator5SolveEv+0x53c)[0x15554532c60c]
+[node013:99885] [10] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x4863eb]
+[node013:99885] [11] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x485eb8]
+[node013:99885] [12] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x426c67]
+[node013:99885] [13] /lib64/libc.so.6(__libc_start_main+0xe5)[0x15553fced7e5]
+[node013:99885] [14] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x4262a6]
+[node013:99885] *** End of error message ***
+[file orca_tools/Tool-Parallel/pal1.cpp, line 3337, Process 26]: Error in PAL_fseek
+
+[node013:99889] *** Process received signal ***
+[node013:99889] Signal: Aborted (6)
+[node013:99889] Signal code:  (-6)
+[node013:99889] [ 0] /lib64/libc.so.6(+0x4e5b0)[0x15553fd015b0]
+[node013:99889] [ 1] /lib64/libc.so.6(gsignal+0x10f)[0x15553fd0152f]
+[node013:99889] [ 2] /lib64/libc.so.6(abort+0x127)[0x15553fcd4e65]
+[node013:99889] [ 3] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z9PAL_Aborti+0x20)[0x155545190020]
+[node013:99889] [ 4] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z9PAL_fseekiP8_IO_FILEli+0x8d)[0x15554519877d]
+[node013:99889] [ 5] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_ZN16TMatrixContainer19SetFilePointerWriteEii+0xce)[0x155544c57e9e]
+[node013:99889] [ 6] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_ZN16TMatrixContainer9AddMatrixIdEEiiiRK10TMatrixSymIT_Ebb+0xbb)[0x155544c6b06b]
+[node013:99889] [ 7] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z27SHARK_DRIVER_FockMatrix_2elR13TORCAPointersR15TSharkInterfacebbddlP10TMatrixSymIdES5_P13TIntegralListP14T3IntegralListlPd+0x345)[0x15554149c445]
+[node013:99889] [ 8] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x49a18b]
+[node013:99889] [ 9] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_ZN12TRAHIterator5SolveEv+0x53c)[0x15554532c60c]
+[node013:99889] [10] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x4863eb]
+[node013:99889] [11] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x485eb8]
+[node013:99889] [12] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x426c67]
+[node013:99889] [13] /lib64/libc.so.6(__libc_start_main+0xe5)[0x15553fced7e5]
+[node013:99889] [14] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x4262a6]
+[node013:99889] *** End of error message ***
+[file orca_tools/Tool-Parallel/pal1.cpp, line 3337, Process 27]: Error in PAL_fseek
+
+[node013:99886] *** Process received signal ***
+[node013:99886] Signal: Aborted (6)
+[node013:99886] Signal code:  (-6)
+[node013:99886] [ 0] /lib64/libc.so.6(+0x4e5b0)[0x15553fd015b0]
+[node013:99886] [ 1] /lib64/libc.so.6(gsignal+0x10f)[0x15553fd0152f]
+[node013:99886] [ 2] /lib64/libc.so.6(abort+0x127)[0x15553fcd4e65]
+[node013:99886] [ 3] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z9PAL_Aborti+0x20)[0x155545190020]
+[node013:99886] [ 4] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z9PAL_fseekiP8_IO_FILEli+0x8d)[0x15554519877d]
+[node013:99886] [ 5] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_ZN16TMatrixContainer19SetFilePointerWriteEii+0xce)[0x155544c57e9e]
+[node013:99886] [ 6] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_ZN16TMatrixContainer9AddMatrixIdEEiiiRK10TMatrixSymIT_Ebb+0xbb)[0x155544c6b06b]
+[node013:99886] [ 7] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z27SHARK_DRIVER_FockMatrix_2elR13TORCAPointersR15TSharkInterfacebbddlP10TMatrixSymIdES5_P13TIntegralListP14T3IntegralListlPd+0x345)[0x15554149c445]
+[node013:99886] [ 8] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x49a18b]
+[node013:99886] [ 9] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_ZN12TRAHIterator5SolveEv+0x53c)[0x15554532c60c]
+[node013:99886] [10] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x4863eb]
+[node013:99886] [11] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x485eb8]
+[node013:99886] [12] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x426c67]
+[node013:99886] [13] /lib64/libc.so.6(__libc_start_main+0xe5)[0x15553fced7e5]
+[node013:99886] [14] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x4262a6]
+[node013:99886] *** End of error message ***
+[file orca_tools/Tool-Parallel/pal1.cpp, line 3337, Process 28]: Error in PAL_fseek
+
+[node013:99893] *** Process received signal ***
+[node013:99893] Signal: Aborted (6)
+[node013:99893] Signal code:  (-6)
+[node013:99893] [ 0] /lib64/libc.so.6(+0x4e5b0)[0x15553fd015b0]
+[node013:99893] [ 1] /lib64/libc.so.6(gsignal+0x10f)[0x15553fd0152f]
+[node013:99893] [ 2] /lib64/libc.so.6(abort+0x127)[0x15553fcd4e65]
+[node013:99893] [ 3] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z9PAL_Aborti+0x20)[0x155545190020]
+[node013:99893] [ 4] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z9PAL_fseekiP8_IO_FILEli+0x8d)[0x15554519877d]
+[node013:99893] [ 5] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_ZN16TMatrixContainer19SetFilePointerWriteEii+0xce)[0x155544c57e9e]
+[node013:99893] [ 6] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_ZN16TMatrixContainer9AddMatrixIdEEiiiRK10TMatrixSymIT_Ebb+0xbb)[0x155544c6b06b]
+[node013:99893] [ 7] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z27SHARK_DRIVER_FockMatrix_2elR13TORCAPointersR15TSharkInterfacebbddlP10TMatrixSymIdES5_P13TIntegralListP14T3IntegralListlPd+0x345)[0x15554149c445]
+[node013:99893] [ 8] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x49a18b]
+[node013:99893] [ 9] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_ZN12TRAHIterator5SolveEv+0x53c)[0x15554532c60c]
+[node013:99893] [10] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x4863eb]
+[node013:99893] [11] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x485eb8]
+[node013:99893] [12] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x426c67]
+[node013:99893] [13] /lib64/libc.so.6(__libc_start_main+0xe5)[0x15553fced7e5]
+[node013:99893] [14] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x4262a6]
+[node013:99893] *** End of error message ***
+[file orca_tools/Tool-Parallel/pal1.cpp, line 3337, Process 29]: Error in PAL_fseek
+
+[node013:99891] *** Process received signal ***
+[node013:99891] Signal: Aborted (6)
+[node013:99891] Signal code:  (-6)
+[node013:99891] [ 0] /lib64/libc.so.6(+0x4e5b0)[0x15553fd015b0]
+[node013:99891] [ 1] /lib64/libc.so.6(gsignal+0x10f)[0x15553fd0152f]
+[node013:99891] [ 2] /lib64/libc.so.6(abort+0x127)[0x15553fcd4e65]
+[node013:99891] [ 3] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z9PAL_Aborti+0x20)[0x155545190020]
+[node013:99891] [ 4] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z9PAL_fseekiP8_IO_FILEli+0x8d)[0x15554519877d]
+[node013:99891] [ 5] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_ZN16TMatrixContainer19SetFilePointerWriteEii+0xce)[0x155544c57e9e]
+[node013:99891] [ 6] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_ZN16TMatrixContainer9AddMatrixIdEEiiiRK10TMatrixSymIT_Ebb+0xbb)[0x155544c6b06b]
+[node013:99891] [ 7] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z27SHARK_DRIVER_FockMatrix_2elR13TORCAPointersR15TSharkInterfacebbddlP10TMatrixSymIdES5_P13TIntegralListP14T3IntegralListlPd+0x345)[0x15554149c445]
+[node013:99891] [ 8] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x49a18b]
+[node013:99891] [ 9] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_ZN12TRAHIterator5SolveEv+0x53c)[0x15554532c60c]
+[node013:99891] [10] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x4863eb]
+[node013:99891] [11] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x485eb8]
+[node013:99891] [12] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x426c67]
+[node013:99891] [13] /lib64/libc.so.6(__libc_start_main+0xe5)[0x15553fced7e5]
+[node013:99891] [14] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x4262a6]
+[node013:99891] *** End of error message ***
+[file orca_tools/Tool-Parallel/pal1.cpp, line 3337, Process 30]: Error in PAL_fseek
+
+[node013:99892] *** Process received signal ***
+[node013:99892] Signal: Aborted (6)
+[node013:99892] Signal code:  (-6)
+[node013:99892] [ 0] /lib64/libc.so.6(+0x4e5b0)[0x15553fd015b0]
+[node013:99892] [ 1] /lib64/libc.so.6(gsignal+0x10f)[0x15553fd0152f]
+[node013:99892] [ 2] /lib64/libc.so.6(abort+0x127)[0x15553fcd4e65]
+[node013:99892] [ 3] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z9PAL_Aborti+0x20)[0x155545190020]
+[node013:99892] [ 4] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z9PAL_fseekiP8_IO_FILEli+0x8d)[0x15554519877d]
+[node013:99892] [ 5] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_ZN16TMatrixContainer19SetFilePointerWriteEii+0xce)[0x155544c57e9e]
+[node013:99892] [ 6] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_ZN16TMatrixContainer9AddMatrixIdEEiiiRK10TMatrixSymIT_Ebb+0xbb)[0x155544c6b06b]
+[node013:99892] [ 7] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z27SHARK_DRIVER_FockMatrix_2elR13TORCAPointersR15TSharkInterfacebbddlP10TMatrixSymIdES5_P13TIntegralListP14T3IntegralListlPd+0x345)[0x15554149c445]
+[node013:99892] [ 8] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x49a18b]
+[node013:99892] [ 9] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_ZN12TRAHIterator5SolveEv+0x53c)[0x15554532c60c]
+[node013:99892] [10] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x4863eb]
+[node013:99892] [11] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x485eb8]
+[node013:99892] [12] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x426c67]
+[node013:99892] [13] /lib64/libc.so.6(__libc_start_main+0xe5)[0x15553fced7e5]
+[node013:99892] [14] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x4262a6]
+[node013:99892] *** End of error message ***
+[file orca_tools/Tool-Parallel/pal1.cpp, line 3337, Process 31]: Error in PAL_fseek
+
+[node013:99890] *** Process received signal ***
+[node013:99890] Signal: Aborted (6)
+[node013:99890] Signal code:  (-6)
+[node013:99890] [ 0] /lib64/libc.so.6(+0x4e5b0)[0x15553fd015b0]
+[node013:99890] [ 1] /lib64/libc.so.6(gsignal+0x10f)[0x15553fd0152f]
+[node013:99890] [ 2] /lib64/libc.so.6(abort+0x127)[0x15553fcd4e65]
+[node013:99890] [ 3] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z9PAL_Aborti+0x20)[0x155545190020]
+[node013:99890] [ 4] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z9PAL_fseekiP8_IO_FILEli+0x8d)[0x15554519877d]
+[node013:99890] [ 5] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_ZN16TMatrixContainer19SetFilePointerWriteEii+0xce)[0x155544c57e9e]
+[node013:99890] [ 6] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_ZN16TMatrixContainer9AddMatrixIdEEiiiRK10TMatrixSymIT_Ebb+0xbb)[0x155544c6b06b]
+[node013:99890] [ 7] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z27SHARK_DRIVER_FockMatrix_2elR13TORCAPointersR15TSharkInterfacebbddlP10TMatrixSymIdES5_P13TIntegralListP14T3IntegralListlPd+0x345)[0x15554149c445]
+[node013:99890] [ 8] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x49a18b]
+[node013:99890] [ 9] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_ZN12TRAHIterator5SolveEv+0x53c)[0x15554532c60c]
+[node013:99890] [10] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x4863eb]
+[node013:99890] [11] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x485eb8]
+[node013:99890] [12] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x426c67]
+[node013:99890] [13] /lib64/libc.so.6(__libc_start_main+0xe5)[0x15553fced7e5]
+[node013:99890] [14] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x4262a6]
+[node013:99890] *** End of error message ***
+[file orca_tools/Tool-Parallel/pal1.cpp, line 3337, Process 32]: Error in PAL_fseek
+
+[node013:99901] *** Process received signal ***
+[node013:99901] Signal: Aborted (6)
+[node013:99901] Signal code:  (-6)
+[node013:99901] [ 0] /lib64/libc.so.6(+0x4e5b0)[0x15553fd015b0]
+[node013:99901] [ 1] /lib64/libc.so.6(gsignal+0x10f)[0x15553fd0152f]
+[node013:99901] [ 2] /lib64/libc.so.6(abort+0x127)[0x15553fcd4e65]
+[node013:99901] [ 3] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z9PAL_Aborti+0x20)[0x155545190020]
+[node013:99901] [ 4] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z9PAL_fseekiP8_IO_FILEli+0x8d)[0x15554519877d]
+[node013:99901] [ 5] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_ZN16TMatrixContainer19SetFilePointerWriteEii+0xce)[0x155544c57e9e]
+[node013:99901] [ 6] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_ZN16TMatrixContainer9AddMatrixIdEEiiiRK10TMatrixSymIT_Ebb+0xbb)[0x155544c6b06b]
+[node013:99901] [ 7] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z27SHARK_DRIVER_FockMatrix_2elR13TORCAPointersR15TSharkInterfacebbddlP10TMatrixSymIdES5_P13TIntegralListP14T3IntegralListlPd+0x345)[0x15554149c445]
+[node013:99901] [ 8] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x49a18b]
+[node013:99901] [ 9] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_ZN12TRAHIterator5SolveEv+0x53c)[0x15554532c60c]
+[node013:99901] [10] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x4863eb]
+[node013:99901] [11] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x485eb8]
+[node013:99901] [12] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x426c67]
+[node013:99901] [13] /lib64/libc.so.6(__libc_start_main+0xe5)[0x15553fced7e5]
+[node013:99901] [14] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x4262a6]
+[node013:99901] *** End of error message ***
+[file orca_tools/Tool-Parallel/pal1.cpp, line 3337, Process 33]: Error in PAL_fseek
+
+[node013:99899] *** Process received signal ***
+[node013:99899] Signal: Aborted (6)
+[node013:99899] Signal code:  (-6)
+[node013:99899] [ 0] /lib64/libc.so.6(+0x4e5b0)[0x15553fd015b0]
+[node013:99899] [ 1] /lib64/libc.so.6(gsignal+0x10f)[0x15553fd0152f]
+[node013:99899] [ 2] /lib64/libc.so.6(abort+0x127)[0x15553fcd4e65]
+[node013:99899] [ 3] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z9PAL_Aborti+0x20)[0x155545190020]
+[node013:99899] [ 4] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z9PAL_fseekiP8_IO_FILEli+0x8d)[0x15554519877d]
+[node013:99899] [ 5] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_ZN16TMatrixContainer19SetFilePointerWriteEii+0xce)[0x155544c57e9e]
+[node013:99899] [ 6] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_ZN16TMatrixContainer9AddMatrixIdEEiiiRK10TMatrixSymIT_Ebb+0xbb)[0x155544c6b06b]
+[node013:99899] [ 7] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z27SHARK_DRIVER_FockMatrix_2elR13TORCAPointersR15TSharkInterfacebbddlP10TMatrixSymIdES5_P13TIntegralListP14T3IntegralListlPd+0x345)[0x15554149c445]
+[node013:99899] [ 8] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x49a18b]
+[node013:99899] [ 9] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_ZN12TRAHIterator5SolveEv+0x53c)[0x15554532c60c]
+[node013:99899] [10] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x4863eb]
+[node013:99899] [11] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x485eb8]
+[node013:99899] [12] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x426c67]
+[node013:99899] [13] /lib64/libc.so.6(__libc_start_main+0xe5)[0x15553fced7e5]
+[node013:99899] [14] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x4262a6]
+[node013:99899] *** End of error message ***
+[file orca_tools/Tool-Parallel/pal1.cpp, line 3337, Process 34]: Error in PAL_fseek
+
+[node013:99902] *** Process received signal ***
+[node013:99902] Signal: Aborted (6)
+[node013:99902] Signal code:  (-6)
+[node013:99902] [ 0] /lib64/libc.so.6(+0x4e5b0)[0x15553fd015b0]
+[node013:99902] [ 1] /lib64/libc.so.6(gsignal+0x10f)[0x15553fd0152f]
+[node013:99902] [ 2] /lib64/libc.so.6(abort+0x127)[0x15553fcd4e65]
+[node013:99902] [ 3] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z9PAL_Aborti+0x20)[0x155545190020]
+[node013:99902] [ 4] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z9PAL_fseekiP8_IO_FILEli+0x8d)[0x15554519877d]
+[node013:99902] [ 5] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_ZN16TMatrixContainer19SetFilePointerWriteEii+0xce)[0x155544c57e9e]
+[node013:99902] [ 6] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_ZN16TMatrixContainer9AddMatrixIdEEiiiRK10TMatrixSymIT_Ebb+0xbb)[0x155544c6b06b]
+[node013:99902] [ 7] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z27SHARK_DRIVER_FockMatrix_2elR13TORCAPointersR15TSharkInterfacebbddlP10TMatrixSymIdES5_P13TIntegralListP14T3IntegralListlPd+0x345)[0x15554149c445]
+[node013:99902] [ 8] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x49a18b]
+[node013:99902] [ 9] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_ZN12TRAHIterator5SolveEv+0x53c)[0x15554532c60c]
+[node013:99902] [10] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x4863eb]
+[node013:99902] [11] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x485eb8]
+[node013:99902] [12] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x426c67]
+[node013:99902] [13] /lib64/libc.so.6(__libc_start_main+0xe5)[0x15553fced7e5]
+[node013:99902] [14] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x4262a6]
+[node013:99902] *** End of error message ***
+[node013:99875] [ 0] /lib64/libc.so.6(+0x4e5b0)[0x15553fd015b0]
+[node013:99875] [ 1] /lib64/libc.so.6(gsignal+0x10f)[0x15553fd0152f]
+[node013:99875] [ 2] /lib64/libc.so.6(abort+0x127)[0x15553fcd4e65]
+[node013:99875] [ 3] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z9PAL_Aborti+0x20)[0x155545190020]
+[node013:99875] [ 4] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z9PAL_fseekiP8_IO_FILEli+0x8d)[0x15554519877d]
+[node013:99875] [ 5] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_ZN16TMatrixContainer19SetFilePointerWriteEii+0xce)[0x155544c57e9e]
+[node013:99875] [ 6] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_ZN16TMatrixContainer9AddMatrixIdEEiiiRK10TMatrixSymIT_Ebb+0xbb)[0x155544c6b06b]
+[node013:99875] [ 7] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z27SHARK_DRIVER_FockMatrix_2elR13TORCAPointersR15TSharkInterfacebbddlP10TMatrixSymIdES5_P13TIntegralListP14T3IntegralListlPd+0x345)[0x15554149c445]
+[node013:99875] [ 8] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x49a18b]
+[node013:99875] [ 9] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_ZN12TRAHIterator5SolveEv+0x53c)[0x15554532c60c]
+[node013:99875] [10] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x4863eb]
+[node013:99875] [11] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x485eb8]
+[node013:99875] [12] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x426c67]
+[node013:99875] [13] /lib64/libc.so.6(__libc_start_main+0xe5)[0x15553fced7e5]
+[node013:99875] [14] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x4262a6]
+[node013:99875] *** End of error message ***
+--------------------------------------------------------------------------
+Primary job  terminated normally, but 1 process returned
+a non-zero exit code. Per user-direction, the job has been aborted.
+--------------------------------------------------------------------------
+--------------------------------------------------------------------------
+mpirun noticed that process rank 3 with PID 99847 on node node013 exited on signal 6 (Aborted).
+--------------------------------------------------------------------------
+[file orca_tools/qcmsg.cpp, line 394]: 
+  .... aborting the run
+
+real 24580.23
+user 704031.79
+sys 39623.07

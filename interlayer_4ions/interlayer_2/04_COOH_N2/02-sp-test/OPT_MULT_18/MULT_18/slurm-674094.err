@@ -1,0 +1,13 @@
+
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+!!!                        FATAL ERROR ENCOUNTERED               !!!
+!!!                        -----------------------               !!!
+!!!                           CANNOT OPEN FILE                   !!!
+!!!               Filename: ../../../01-opt-freq/18/system.xyz                                   !!!
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+real 0.04
+user 0.01
+sys 0.03
+rm: cannot remove '/storage/nas_scr/ys0704/slurm_674094/*tmp*': No such file or directory
+rm: cannot remove '/storage/nas_scr/ys0704/slurm_674094/slurm-*': No such file or directory
+rm: cannot remove '/storage/nas_scr/ys0704/CHE/urea/interlayer_4ions/interlayer_2/04_COOH_N2/02-sp-test/OPT_MULT_18/MULT_18/slurm_674094': No such file or directory

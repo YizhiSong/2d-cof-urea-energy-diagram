@@ -1,0 +1,33 @@
+[file orca_tools/qcmat1.cpp, line 2763, Process 0]: Unable to open file system.Q0.tmp in TMatrix<T>::Store(const char *fname)!
+
+[node015:671764] *** Process received signal ***
+[node015:671764] Signal: Aborted (6)
+[node015:671764] Signal code:  (-6)
+[node015:671764] [ 0] /lib64/libc.so.6(+0x4e5b0)[0x15553fd015b0]
+[node015:671764] [ 1] /lib64/libc.so.6(gsignal+0x10f)[0x15553fd0152f]
+[node015:671764] [ 2] /lib64/libc.so.6(abort+0x127)[0x15553fcd4e65]
+[node015:671764] [ 3] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z9PAL_Aborti+0x20)[0x155545190020]
+[node015:671764] [ 4] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z19AbortMessageFmtFunciPKciS0_z+0xb3)[0x1555412efb03]
+[node015:671764] [ 5] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_ZNK10TMatrixSymIdE5StoreEPKc+0xe6)[0x1555412b26f6]
+[node015:671764] [ 6] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_ZN10MatrixLife5SleepI10TMatrixSymIdEEEvPT_PA512_Kcl+0x61)[0x155541244e91]
+[node015:671764] [ 7] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x499dd3]
+[node015:671764] [ 8] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_ZN12TRAHIterator5SolveEv+0x53c)[0x15554532c60c]
+[node015:671764] [ 9] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x4863eb]
+[node015:671764] [10] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x485eb8]
+[node015:671764] [11] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x426c67]
+[node015:671764] [12] /lib64/libc.so.6(__libc_start_main+0xe5)[0x15553fced7e5]
+[node015:671764] [13] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x4262a6]
+[node015:671764] *** End of error message ***
+--------------------------------------------------------------------------
+Primary job  terminated normally, but 1 process returned
+a non-zero exit code. Per user-direction, the job has been aborted.
+--------------------------------------------------------------------------
+--------------------------------------------------------------------------
+mpirun noticed that process rank 0 with PID 671764 on node node015 exited on signal 6 (Aborted).
+--------------------------------------------------------------------------
+[file orca_tools/qcmsg.cpp, line 394]: 
+  .... aborting the run
+
+real 26259.66
+user 667736.19
+sys 36940.09

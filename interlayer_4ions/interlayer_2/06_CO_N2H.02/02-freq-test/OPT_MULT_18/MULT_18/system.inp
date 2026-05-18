@@ -1,0 +1,8 @@
+%maxcore 5000
+%pal
+nprocs 36
+end
+
+! PBE0 D3BJ def2-SVP def2/J RIJCOSX TightSCF Freq CPCM(WATER)
+
+* xyzfile 10 18 01.xyz

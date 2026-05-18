@@ -1,0 +1,27 @@
+%maxcore 5000
+%pal
+nprocs 36
+end
+
+! PBE0 D3BJ def2-TZVP def2/J RIJCOSX TightSCF Opt TightOpt CPCM(WATER)
+
+* xyzfile 10 18 01.xyz
+
+%geom
+  Constraints
+    { F 59 C }
+    { F 62 C }
+    { F 51 C }
+    { F 70 C }
+    { F 40 C }
+    { F 75 C }
+    { F 41 C }
+    { F 30 C }
+    { F 22 C }
+    { F 35 C }
+    { F 19 C }
+    { F 0  C }
+    { F 11 C }
+    { F 1  C }
+  End
+End

@@ -1,0 +1,8 @@
+%maxcore 5000
+%pal
+nprocs 36
+end
+
+! PBE0 D3BJ def2-SVP def2/J RIJCOSX TightSCF Opt TightOpt Freq
+
+* xyzfile 0 1 01.xyz

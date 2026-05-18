@@ -1,0 +1,6 @@
+real 16.84
+user 172.16
+sys 77.23
+rm: cannot remove '/storage/nas_scr/ys0704/slurm_602339/*tmp*': No such file or directory
+rm: cannot remove '/storage/nas_scr/ys0704/slurm_602339/slurm-*': No such file or directory
+rm: cannot remove '/storage/nas_scr/ys0704/CHE/benchmark/H2/02-frequency/slurm_602339': No such file or directory

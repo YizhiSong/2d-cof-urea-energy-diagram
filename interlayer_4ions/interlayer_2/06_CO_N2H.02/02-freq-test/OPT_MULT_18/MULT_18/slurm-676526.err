@@ -1,0 +1,5 @@
+real 15769.43
+user 478235.30
+sys 77302.02
+rm: cannot remove '/storage/nas_scr/ys0704/slurm_676526/slurm-*': No such file or directory
+rm: cannot remove '/storage/nas_scr/ys0704/CHE/urea/interlayer_4ions/interlayer_2/06_CO_N2H.02/02-freq-test/OPT_MULT_18/MULT_18/slurm_676526': No such file or directory

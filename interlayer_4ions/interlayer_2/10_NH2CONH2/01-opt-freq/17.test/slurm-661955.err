@@ -1,0 +1,447 @@
+[file orca_leanscf/orca_leanscf.cpp, line 306, Process 10]: Error (ORCA_LEANSCF): unfortunately, the SCF has not converged. There may be a way out but we have to stop here 
+[file orca_leanscf/orca_leanscf.cpp, line 306, Process 35]: Error (ORCA_LEANSCF): unfortunately, the SCF has not converged. There may be a way out but we have to stop here 
+[node007:2160125] *** Process received signal ***
+[node007:2160125] Signal: Aborted (6)
+[node007:2160125] Signal code:  (-6)
+[file orca_leanscf/orca_leanscf.cpp, line 306, Process 1]: Error (ORCA_LEANSCF): unfortunately, the SCF has not converged. There may be a way out but we have to stop here 
+[node007:2160060] *** Process received signal ***
+[node007:2160060] Signal: Aborted (6)
+[node007:2160060] Signal code:  (-6)
+[node007:2160060] [ 0] /lib64/libc.so.6(+0x4e5b0)[0x15553fd015b0]
+[node007:2160060] [ 1] /lib64/libc.so.6(gsignal+0x10f)[0x15553fd0152f]
+[node007:2160060] [ 2] /lib64/libc.so.6(abort+0x127)[0x15553fcd4e65]
+[node007:2160060] [ 3] [file orca_leanscf/orca_leanscf.cpp, line 306, Process 2]: Error (ORCA_LEANSCF): unfortunately, the SCF has not converged. There may be a way out but we have to stop here 
+[node007:2160058] *** Process received signal ***
+[node007:2160058] Signal: Aborted (6)
+[node007:2160058] Signal code:  (-6)
+[file orca_leanscf/orca_leanscf.cpp, line 306, Process 3]: Error (ORCA_LEANSCF): unfortunately, the SCF has not converged. There may be a way out but we have to stop here 
+[node007:2160059] *** Process received signal ***
+[node007:2160059] Signal: Aborted (6)
+[node007:2160059] Signal code:  (-6)
+[node007:2160059] [ 0] /lib64/libc.so.6(+0x4e5b0)[0x15553fd015b0]
+[node007:2160059] [ 1] /lib64/libc.so.6(gsignal+0x10f)[0x15553fd0152f]
+[node007:2160059] [ 2] /lib64/libc.so.6(abort+0x127)[0x15553fcd4e65]
+[node007:2160059] [ 3] [file orca_leanscf/orca_leanscf.cpp, line 306, Process 4]: Error (ORCA_LEANSCF): unfortunately, the SCF has not converged. There may be a way out but we have to stop here 
+[node007:2160061] *** Process received signal ***
+[node007:2160061] Signal: Aborted (6)
+[node007:2160061] Signal code:  (-6)
+[node007:2160061] [ 0] /lib64/libc.so.6(+0x4e5b0)[0x15553fd015b0]
+[node007:2160061] [ 1] /lib64/libc.so.6(gsignal+0x10f)[0x15553fd0152f]
+[node007:2160061] [ 2] /lib64/libc.so.6(abort+0x127)[0x15553fcd4e65]
+[node007:2160061] [ 3] [file orca_leanscf/orca_leanscf.cpp, line 306, Process 5]: Error (ORCA_LEANSCF): unfortunately, the SCF has not converged. There may be a way out but we have to stop here 
+[node007:2160062] *** Process received signal ***
+[node007:2160062] Signal: Aborted (6)
+[node007:2160062] Signal code:  (-6)
+[node007:2160062] [ 0] /lib64/libc.so.6(+0x4e5b0)[0x15553fd015b0]
+[node007:2160062] [ 1] /lib64/libc.so.6(gsignal+0x10f)[0x15553fd0152f]
+[node007:2160062] [ 2] /lib64/libc.so.6(abort+0x127)[0x15553fcd4e65]
+[node007:2160062] [ 3] [file orca_leanscf/orca_leanscf.cpp, line 306, Process 6]: Error (ORCA_LEANSCF): unfortunately, the SCF has not converged. There may be a way out but we have to stop here 
+[node007:2160068] *** Process received signal ***
+[node007:2160068] Signal: Aborted (6)
+[node007:2160068] Signal code:  (-6)
+[file orca_leanscf/orca_leanscf.cpp, line 306, Process 7]: Error (ORCA_LEANSCF): unfortunately, the SCF has not converged. There may be a way out but we have to stop here 
+[node007:2160071] *** Process received signal ***
+[node007:2160071] Signal: Aborted (6)
+[node007:2160071] Signal code:  (-6)
+[file orca_leanscf/orca_leanscf.cpp, line 306, Process 8]: Error (ORCA_LEANSCF): unfortunately, the SCF has not converged. There may be a way out but we have to stop here 
+[node007:2160069] *** Process received signal ***
+[node007:2160069] Signal: Aborted (6)
+[node007:2160069] Signal code:  (-6)
+[file orca_leanscf/orca_leanscf.cpp, line 306, Process 9]: Error (ORCA_LEANSCF): unfortunately, the SCF has not converged. There may be a way out but we have to stop here 
+[node007:2160070] *** Process received signal ***
+[node007:2160070] Signal: Aborted (6)
+[node007:2160070] Signal code:  (-6)
+[file orca_leanscf/orca_leanscf.cpp, line 306, Process 11]: Error (ORCA_LEANSCF): unfortunately, the SCF has not converged. There may be a way out but we have to stop here 
+[node007:2160080] *** Process received signal ***
+[node007:2160080] Signal: Aborted (6)
+[node007:2160080] Signal code:  (-6)
+[file orca_leanscf/orca_leanscf.cpp, line 306, Process 12]: Error (ORCA_LEANSCF): unfortunately, the SCF has not converged. There may be a way out but we have to stop here 
+[node007:2160073] *** Process received signal ***
+[node007:2160073] Signal: Aborted (6)
+[node007:2160073] Signal code:  (-6)
+[node007:2160073] [ 0] /lib64/libc.so.6(+0x4e5b0)[0x15553fd015b0]
+[node007:2160073] [ 1] /lib64/libc.so.6(gsignal+0x10f)[0x15553fd0152f]
+[node007:2160073] [ 2] /lib64/libc.so.6(abort+0x127)[0x15553fcd4e65]
+[node007:2160073] [ 3] [file orca_leanscf/orca_leanscf.cpp, line 306, Process 13]: Error (ORCA_LEANSCF): unfortunately, the SCF has not converged. There may be a way out but we have to stop here 
+[node007:2160074] *** Process received signal ***
+[node007:2160074] Signal: Aborted (6)
+[node007:2160074] Signal code:  (-6)
+[node007:2160074] [ 0] /lib64/libc.so.6(+0x4e5b0)[0x15553fd015b0]
+[node007:2160074] [ 1] /lib64/libc.so.6(gsignal+0x10f)[0x15553fd0152f]
+[node007:2160074] [ 2] /lib64/libc.so.6(abort+0x127)[0x15553fcd4e65]
+[node007:2160074] [ 3] [file orca_leanscf/orca_leanscf.cpp, line 306, Process 14]: Error (ORCA_LEANSCF): unfortunately, the SCF has not converged. There may be a way out but we have to stop here 
+[node007:2160082] *** Process received signal ***
+[node007:2160082] Signal: Aborted (6)
+[node007:2160082] Signal code:  (-6)
+[file orca_leanscf/orca_leanscf.cpp, line 306, Process 15]: Error (ORCA_LEANSCF): unfortunately, the SCF has not converged. There may be a way out but we have to stop here 
+[node007:2160084] *** Process received signal ***
+[node007:2160084] Signal: Aborted (6)
+[node007:2160084] Signal code:  (-6)
+[file orca_leanscf/orca_leanscf.cpp, line 306, Process 16]: Error (ORCA_LEANSCF): unfortunately, the SCF has not converged. There may be a way out but we have to stop here 
+[node007:2160081] *** Process received signal ***
+[node007:2160081] Signal: Aborted (6)
+[node007:2160081] Signal code:  (-6)
+[node007:2160081] [ 0] [file orca_leanscf/orca_leanscf.cpp, line 306, Process 17]: Error (ORCA_LEANSCF): unfortunately, the SCF has not converged. There may be a way out but we have to stop here 
+[node007:2160083] *** Process received signal ***
+[node007:2160083] Signal: Aborted (6)
+[node007:2160083] Signal code:  (-6)
+[node007:2160083] [ 0] /lib64/libc.so.6(+0x4e5b0)[0x15553fd015b0]
+[node007:2160083] [ 1] /lib64/libc.so.6(gsignal+0x10f)[0x15553fd0152f]
+[node007:2160083] [ 2] /lib64/libc.so.6(abort+0x127)[0x15553fcd4e65]
+[node007:2160083] [ 3] [file orca_leanscf/orca_leanscf.cpp, line 306, Process 18]: Error (ORCA_LEANSCF): unfortunately, the SCF has not converged. There may be a way out but we have to stop here 
+[node007:2160103] *** Process received signal ***
+[node007:2160103] Signal: Aborted (6)
+[node007:2160103] Signal code:  (-6)
+[node007:2160103] [ 0] /lib64/libc.so.6(+0x4e5b0)[0x15553fd015b0]
+[node007:2160103] [ 1] /lib64/libc.so.6(gsignal+0x10f)[0x15553fd0152f]
+[node007:2160103] [ 2] /lib64/libc.so.6(abort+0x127)[0x15553fcd4e65]
+[node007:2160103] [ 3] [file orca_leanscf/orca_leanscf.cpp, line 306, Process 19]: Error (ORCA_LEANSCF): unfortunately, the SCF has not converged. There may be a way out but we have to stop here 
+[node007:2160098] *** Process received signal ***
+[node007:2160098] Signal: Aborted (6)
+[node007:2160098] Signal code:  (-6)
+[node007:2160098] [ 0] /lib64/libc.so.6(+0x4e5b0)[0x15553fd015b0]
+[node007:2160098] [ 1] /lib64/libc.so.6(gsignal+0x10f)[0x15553fd0152f]
+[node007:2160098] [ 2] /lib64/libc.so.6(abort+0x127)[0x15553fcd4e65]
+[node007:2160098] [ 3] [file orca_leanscf/orca_leanscf.cpp, line 306, Process 20]: Error (ORCA_LEANSCF): unfortunately, the SCF has not converged. There may be a way out but we have to stop here 
+[node007:2160102] *** Process received signal ***
+[node007:2160102] Signal: Aborted (6)
+[node007:2160102] Signal code:  (-6)
+[node007:2160102] [ 0] /lib64/libc.so.6(+0x4e5b0)[0x15553fd015b0]
+[node007:2160102] [ 1] /lib64/libc.so.6(gsignal+0x10f)[0x15553fd0152f]
+[node007:2160102] [ 2] /lib64/libc.so.6(abort+0x127)[0x15553fcd4e65]
+[node007:2160102] [ 3] [file orca_leanscf/orca_leanscf.cpp, line 306, Process 21]: Error (ORCA_LEANSCF): unfortunately, the SCF has not converged. There may be a way out but we have to stop here 
+[node007:2160097] *** Process received signal ***
+[node007:2160097] Signal: Aborted (6)
+[node007:2160097] Signal code:  (-6)
+[node007:2160097] [ 0] /lib64/libc.so.6(+0x4e5b0)[0x15553fd015b0]
+[node007:2160097] [ 1] [file orca_leanscf/orca_leanscf.cpp, line 306, Process 22]: Error (ORCA_LEANSCF): unfortunately, the SCF has not converged. There may be a way out but we have to stop here 
+[node007:2160109] *** Process received signal ***
+[node007:2160109] Signal: Aborted (6)
+[node007:2160109] Signal code:  (-6)
+[node007:2160109] [ 0] [file orca_leanscf/orca_leanscf.cpp, line 306, Process 23]: Error (ORCA_LEANSCF): unfortunately, the SCF has not converged. There may be a way out but we have to stop here 
+[node007:2160105] *** Process received signal ***
+[node007:2160105] Signal: Aborted (6)
+[node007:2160105] Signal code:  (-6)
+[node007:2160105] [ 0] /lib64/libc.so.6(+0x4e5b0)[0x15553fd015b0]
+[node007:2160105] [ 1] /lib64/libc.so.6(gsignal+0x10f)[0x15553fd0152f]
+[node007:2160105] [ 2] [file orca_leanscf/orca_leanscf.cpp, line 306, Process 24]: Error (ORCA_LEANSCF): unfortunately, the SCF has not converged. There may be a way out but we have to stop here 
+[node007:2160112] *** Process received signal ***
+[node007:2160112] Signal: Aborted (6)
+[node007:2160112] Signal code:  (-6)
+[node007:2160112] [ 0] /lib64/libc.so.6(+0x4e5b0)[0x15553fd015b0]
+[node007:2160112] [ 1] /lib64/libc.so.6(gsignal+0x10f)[0x15553fd0152f]
+[node007:2160112] [ 2] [file orca_leanscf/orca_leanscf.cpp, line 306, Process 25]: Error (ORCA_LEANSCF): unfortunately, the SCF has not converged. There may be a way out but we have to stop here 
+[node007:2160107] *** Process received signal ***
+[node007:2160107] Signal: Aborted (6)
+[node007:2160107] Signal code:  (-6)
+[node007:2160107] [ 0] /lib64/libc.so.6(+0x4e5b0)[0x15553fd015b0]
+[node007:2160107] [ 1] /lib64/libc.so.6(gsignal+0x10f)[0x15553fd0152f]
+[node007:2160107] [ 2] /lib64/libc.so.6(abort+0x127)[0x15553fcd4e65]
+[node007:2160107] [ 3] [file orca_leanscf/orca_leanscf.cpp, line 306, Process 26]: Error (ORCA_LEANSCF): unfortunately, the SCF has not converged. There may be a way out but we have to stop here 
+[node007:2160120] *** Process received signal ***
+[node007:2160120] Signal: Aborted (6)
+[node007:2160120] Signal code:  (-6)
+[node007:2160120] [ 0] /lib64/libc.so.6(+0x4e5b0)[0x15553fd015b0]
+[node007:2160120] [ 1] /lib64/libc.so.6(gsignal+0x10f)[0x15553fd0152f]
+[node007:2160120] [ 2] /lib64/libc.so.6(abort+0x127)[0x15553fcd4e65]
+[node007:2160120] [ 3] [file orca_leanscf/orca_leanscf.cpp, line 306, Process 27]: Error (ORCA_LEANSCF): unfortunately, the SCF has not converged. There may be a way out but we have to stop here 
+[node007:2160116] *** Process received signal ***
+[node007:2160116] Signal: Aborted (6)
+[node007:2160116] Signal code:  (-6)
+[node007:2160116] [ 0] /lib64/libc.so.6(+0x4e5b0)[0x15553fd015b0]
+[node007:2160116] [ 1] /lib64/libc.so.6(gsignal+0x10f)[0x15553fd0152f]
+[node007:2160116] [ 2] /lib64/libc.so.6(abort+0x127)[0x15553fcd4e65]
+[node007:2160116] [ 3] [file orca_leanscf/orca_leanscf.cpp, line 306, Process 28]: Error (ORCA_LEANSCF): unfortunately, the SCF has not converged. There may be a way out but we have to stop here 
+[node007:2160119] *** Process received signal ***
+[node007:2160119] Signal: Aborted (6)
+[node007:2160119] Signal code:  (-6)
+[node007:2160119] [ 0] /lib64/libc.so.6(+0x4e5b0)[0x15553fd015b0]
+[node007:2160119] [ 1] /lib64/libc.so.6(gsignal+0x10f)[0x15553fd0152f]
+[node007:2160119] [ 2] [file orca_leanscf/orca_leanscf.cpp, line 306, Process 29]: Error (ORCA_LEANSCF): unfortunately, the SCF has not converged. There may be a way out but we have to stop here 
+[node007:2160115] *** Process received signal ***
+[node007:2160115] Signal: Aborted (6)
+[node007:2160115] Signal code:  (-6)
+[node007:2160115] [ 0] /lib64/libc.so.6(+0x4e5b0)[0x15553fd015b0]
+[node007:2160115] [ 1] /lib64/libc.so.6(gsignal+0x10f)[0x15553fd0152f]
+[node007:2160115] [ 2] /lib64/libc.so.6(abort+0x127)[0x15553fcd4e65]
+[node007:2160115] [ 3] [file orca_leanscf/orca_leanscf.cpp, line 306, Process 30]: Error (ORCA_LEANSCF): unfortunately, the SCF has not converged. There may be a way out but we have to stop here 
+[node007:2160123] *** Process received signal ***
+[node007:2160123] Signal: Aborted (6)
+[node007:2160123] Signal code:  (-6)
+[node007:2160123] [ 0] /lib64/libc.so.6(+0x4e5b0)[0x15553fd015b0]
+[node007:2160123] [ 1] /lib64/libc.so.6(gsignal+0x10f)[0x15553fd0152f]
+[node007:2160123] [ 2] /lib64/libc.so.6(abort+0x127)[0x15553fcd4e65]
+[node007:2160123] [ 3] [file orca_leanscf/orca_leanscf.cpp, line 306, Process 31]: Error (ORCA_LEANSCF): unfortunately, the SCF has not converged. There may be a way out but we have to stop here 
+[node007:2160121] *** Process received signal ***
+[node007:2160121] Signal: Aborted (6)
+[node007:2160121] Signal code:  (-6)
+[node007:2160121] [ 0] /lib64/libc.so.6(+0x4e5b0)[0x15553fd015b0]
+[node007:2160121] [ 1] /lib64/libc.so.6(gsignal+0x10f)[0x15553fd0152f]
+[node007:2160121] [ 2] /lib64/libc.so.6(abort+0x127)[0x15553fcd4e65]
+[node007:2160121] [ 3] [file orca_leanscf/orca_leanscf.cpp, line 306, Process 32]: Error (ORCA_LEANSCF): unfortunately, the SCF has not converged. There may be a way out but we have to stop here 
+[node007:2160124] *** Process received signal ***
+[node007:2160124] Signal: Aborted (6)
+[node007:2160124] Signal code:  (-6)
+[node007:2160124] [ 0] /lib64/libc.so.6(+0x4e5b0)[0x15553fd015b0]
+[node007:2160124] [ 1] /lib64/libc.so.6(gsignal+0x10f)[0x15553fd0152f]
+[node007:2160124] [ 2] /lib64/libc.so.6(abort+0x127)[0x15553fcd4e65]
+[node007:2160124] [ 3] [file orca_leanscf/orca_leanscf.cpp, line 306, Process 33]: Error (ORCA_LEANSCF): unfortunately, the SCF has not converged. There may be a way out but we have to stop here 
+[node007:2160122] *** Process received signal ***
+[node007:2160122] Signal: Aborted (6)
+[node007:2160122] Signal code:  (-6)
+[node007:2160122] [ 0] /lib64/libc.so.6(+0x4e5b0)[0x15553fd015b0]
+[node007:2160122] [ 1] /lib64/libc.so.6(gsignal+0x10f)[0x15553fd0152f]
+[node007:2160122] [ 2] /lib64/libc.so.6(abort+0x127)[0x15553fcd4e65]
+[node007:2160122] [ 3] [file orca_leanscf/orca_leanscf.cpp, line 306, Process 34]: Error (ORCA_LEANSCF): unfortunately, the SCF has not converged. There may be a way out but we have to stop here 
+[node007:2160126] *** Process received signal ***
+[node007:2160126] Signal: Aborted (6)
+[node007:2160126] Signal code:  (-6)
+[node007:2160126] [ 0] /lib64/libc.so.6(+0x4e5b0)[0x15553fd015b0]
+[node007:2160126] [ 1] /lib64/libc.so.6(gsignal+0x10f)[0x15553fd0152f]
+[node007:2160126] [ 2] /lib64/libc.so.6(abort+0x127)[0x15553fcd4e65]
+[node007:2160126] [ 3] [node007:2160072] *** Process received signal ***
+[node007:2160072] Signal: Aborted (6)
+[node007:2160072] Signal code:  (-6)
+[node007:2160072] [ 0] /lib64/libc.so.6(+0x4e5b0)[0x15553fd015b0]
+[node007:2160072] [ 1] /lib64/libc.so.6(gsignal+0x10f)[0x15553fd0152f]
+[node007:2160072] [ 2] /lib64/libc.so.6(abort+0x127)[0x15553fcd4e65]
+[node007:2160072] [ 3] [file orca_leanscf/orca_leanscf.cpp, line 306, Process 0]: Error (ORCA_LEANSCF): unfortunately, the SCF has not converged. There may be a way out but we have to stop here 
+[node007:2160057] *** Process received signal ***
+[node007:2160057] Signal: Aborted (6)
+[node007:2160057] Signal code:  (-6)
+[node007:2160057] [ 0] [node007:2160125] [ 0] /lib64/libc.so.6(+0x4e5b0)[0x15553fd015b0]
+[node007:2160125] [ 1] /lib64/libc.so.6(gsignal+0x10f)[0x15553fd0152f]
+[node007:2160125] [ 2] /lib64/libc.so.6(abort+0x127)[0x15553fcd4e65]
+[node007:2160125] [ 3] [node007:2160058] [ 0] /lib64/libc.so.6(+0x4e5b0)[0x15553fd015b0]
+[node007:2160058] [ 1] /lib64/libc.so.6(gsignal+0x10f)[0x15553fd0152f]
+[node007:2160058] [ 2] /lib64/libc.so.6(abort+0x127)[0x15553fcd4e65]
+[node007:2160058] [ 3] [node007:2160068] [ 0] /lib64/libc.so.6(+0x4e5b0)[0x15553fd015b0]
+[node007:2160068] [ 1] /lib64/libc.so.6(gsignal+0x10f)[0x15553fd0152f]
+[node007:2160068] [ 2] /lib64/libc.so.6(abort+0x127)[0x15553fcd4e65]
+[node007:2160068] [ 3] [node007:2160071] [ 0] /lib64/libc.so.6(+0x4e5b0)[0x15553fd015b0]
+[node007:2160071] [ 1] /lib64/libc.so.6(gsignal+0x10f)[0x15553fd0152f]
+[node007:2160071] [ 2] /lib64/libc.so.6(abort+0x127)[0x15553fcd4e65]
+[node007:2160071] [ 3] [node007:2160069] [ 0] /lib64/libc.so.6(+0x4e5b0)[0x15553fd015b0]
+[node007:2160069] [ 1] /lib64/libc.so.6(gsignal+0x10f)[0x15553fd0152f]
+[node007:2160069] [ 2] /lib64/libc.so.6(abort+0x127)[0x15553fcd4e65]
+[node007:2160069] [ 3] [node007:2160070] [ 0] /lib64/libc.so.6(+0x4e5b0)[0x15553fd015b0]
+[node007:2160070] [ 1] /lib64/libc.so.6(gsignal+0x10f)[0x15553fd0152f]
+[node007:2160070] [ 2] /lib64/libc.so.6(abort+0x127)[0x15553fcd4e65]
+[node007:2160070] [ 3] [node007:2160080] [ 0] /lib64/libc.so.6(+0x4e5b0)[0x15553fd015b0]
+[node007:2160080] [ 1] /lib64/libc.so.6(gsignal+0x10f)[0x15553fd0152f]
+[node007:2160080] [ 2] /lib64/libc.so.6(abort+0x127)[0x15553fcd4e65]
+[node007:2160080] [ 3] [node007:2160082] [ 0] /lib64/libc.so.6(+0x4e5b0)[0x15553fd015b0]
+[node007:2160082] [ 1] /lib64/libc.so.6(gsignal+0x10f)[0x15553fd0152f]
+[node007:2160082] [ 2] /lib64/libc.so.6(abort+0x127)[0x15553fcd4e65]
+[node007:2160082] [ 3] [node007:2160084] [ 0] /lib64/libc.so.6(+0x4e5b0)[0x15553fd015b0]
+[node007:2160084] [ 1] /lib64/libc.so.6(gsignal+0x10f)[0x15553fd0152f]
+[node007:2160084] [ 2] /lib64/libc.so.6(abort+0x127)[0x15553fcd4e65]
+[node007:2160084] [ 3] /lib64/libc.so.6(+0x4e5b0)[0x15553fd015b0]
+[node007:2160081] [ 1] /lib64/libc.so.6(gsignal+0x10f)[0x15553fd0152f]
+[node007:2160081] [ 2] /lib64/libc.so.6(abort+0x127)[0x15553fcd4e65]
+[node007:2160081] [ 3] /lib64/libc.so.6(gsignal+0x10f)[0x15553fd0152f]
+[node007:2160097] [ 2] /lib64/libc.so.6(abort+0x127)[0x15553fcd4e65]
+[node007:2160097] [ 3] /lib64/libc.so.6(+0x4e5b0)[0x15553fd015b0]
+[node007:2160109] [ 1] /lib64/libc.so.6(gsignal+0x10f)[0x15553fd0152f]
+[node007:2160109] [ 2] /lib64/libc.so.6(abort+0x127)[0x15553fcd4e65]
+[node007:2160109] [ 3] /lib64/libc.so.6(abort+0x127)[0x15553fcd4e65]
+[node007:2160105] [ 3] /lib64/libc.so.6(abort+0x127)[0x15553fcd4e65]
+[node007:2160112] [ 3] /lib64/libc.so.6(abort+0x127)[0x15553fcd4e65]
+[node007:2160119] [ 3] /lib64/libc.so.6(+0x4e5b0)[0x15553fd015b0]
+[node007:2160057] [ 1] /lib64/libc.so.6(gsignal+0x10f)[0x15553fd0152f]
+[node007:2160057] [ 2] /lib64/libc.so.6(abort+0x127)[0x15553fcd4e65]
+[node007:2160057] [ 3] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z9PAL_Aborti+0x20)[0x155545190020]
+/cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z9PAL_Aborti+0x20)[0x155545190020]
+[node007:2160061] [ 4] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x426dcf]
+[node007:2160061] [ 5] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z9PAL_Aborti+0x20)[0x155545190020]
+[node007:2160060] [ 4] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x426dcf]
+[node007:2160060] [ 5] /lib64/libc.so.6(__libc_start_main+0xe5)[0x15553fced7e5]
+[node007:2160060] [ 6] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x4262a6]
+[node007:2160060] *** End of error message ***
+/cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z9PAL_Aborti+0x20)[0x155545190020]
+[node007:2160059] [ 4] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x426dcf]
+[node007:2160059] [ 5] /lib64/libc.so.6(__libc_start_main+0xe5)[0x15553fced7e5]
+[node007:2160059] [ 6] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x4262a6]
+[node007:2160059] *** End of error message ***
+/cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z9PAL_Aborti+0x20)[0x155545190020]
+[node007:2160062] [ 4] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x426dcf]
+[node007:2160062] [ 5] /lib64/libc.so.6(__libc_start_main+0xe5)[0x15553fced7e5]
+[node007:2160062] [ 6] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x4262a6]
+[node007:2160062] *** End of error message ***
+/cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z9PAL_Aborti+0x20)[0x155545190020]
+[node007:2160074] [ 4] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x426dcf]
+[node007:2160074] [ 5] /lib64/libc.so.6(__libc_start_main+0xe5)[0x15553fced7e5]
+[node007:2160074] [ 6] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x4262a6]
+[node007:2160074] *** End of error message ***
+/cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z9PAL_Aborti+0x20)[0x155545190020]
+[node007:2160083] [ 4] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x426dcf]
+[node007:2160083] [ 5] /lib64/libc.so.6(__libc_start_main+0xe5)[0x15553fced7e5]
+[node007:2160083] [ 6] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x4262a6]
+[node007:2160083] *** End of error message ***
+/cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z9PAL_Aborti+0x20)[0x155545190020]
+[node007:2160103] [ 4] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x426dcf]
+[node007:2160103] [ 5] /lib64/libc.so.6(__libc_start_main+0xe5)[0x15553fced7e5]
+[node007:2160103] [ 6] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x4262a6]
+[node007:2160103] *** End of error message ***
+/cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z9PAL_Aborti+0x20)[0x155545190020]
+[node007:2160098] [ 4] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x426dcf]
+[node007:2160098] [ 5] /lib64/libc.so.6(__libc_start_main+0xe5)[0x15553fced7e5]
+[node007:2160098] [ 6] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x4262a6]
+[node007:2160098] *** End of error message ***
+/cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z9PAL_Aborti+0x20)[0x155545190020]
+[node007:2160102] [ 4] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x426dcf]
+[node007:2160102] [ 5] /lib64/libc.so.6(__libc_start_main+0xe5)[0x15553fced7e5]
+[node007:2160102] [ 6] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x4262a6]
+[node007:2160102] *** End of error message ***
+/cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z9PAL_Aborti+0x20)[0x155545190020]
+[node007:2160107] [ 4] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x426dcf]
+[node007:2160107] [ 5] /lib64/libc.so.6(__libc_start_main+0xe5)[0x15553fced7e5]
+[node007:2160107] [ 6] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x4262a6]
+[node007:2160107] *** End of error message ***
+/cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z9PAL_Aborti+0x20)[0x155545190020]
+[node007:2160120] [ 4] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x426dcf]
+[node007:2160120] [ 5] /lib64/libc.so.6(__libc_start_main+0xe5)[0x15553fced7e5]
+[node007:2160120] [ 6] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x4262a6]
+[node007:2160120] *** End of error message ***
+/cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z9PAL_Aborti+0x20)[0x155545190020]
+[node007:2160116] [ 4] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x426dcf]
+[node007:2160116] [ 5] /lib64/libc.so.6(__libc_start_main+0xe5)[0x15553fced7e5]
+[node007:2160116] [ 6] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x4262a6]
+[node007:2160116] *** End of error message ***
+/lib64/libc.so.6(__libc_start_main+0xe5)[0x15553fced7e5]
+[node007:2160061] [ 6] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x4262a6]
+[node007:2160061] *** End of error message ***
+/cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z9PAL_Aborti+0x20)[0x155545190020]
+[node007:2160073] [ 4] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x426dcf]
+[node007:2160073] [ 5] /lib64/libc.so.6(__libc_start_main+0xe5)[0x15553fced7e5]
+[node007:2160073] [ 6] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x4262a6]
+[node007:2160073] *** End of error message ***
+/cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z9PAL_Aborti+0x20)[0x155545190020]
+[node007:2160125] [ 4] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x426dcf]
+[node007:2160125] [ 5] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z9PAL_Aborti+0x20)[0x155545190020]
+[node007:2160081] [ 4] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x426dcf]
+[node007:2160081] [ 5] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z9PAL_Aborti+0x20)[0x155545190020]
+[node007:2160121] [ 4] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x426dcf]
+[node007:2160121] [ 5] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z9PAL_Aborti+0x20)[0x155545190020]
+[node007:2160084] [ 4] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x426dcf]
+[node007:2160084] [ 5] /lib64/libc.so.6(__libc_start_main+0xe5)[0x15553fced7e5]
+[node007:2160125] [ 6] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x4262a6]
+[node007:2160125] *** End of error message ***
+/cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z9PAL_Aborti+0x20)[0x155545190020]
+[node007:2160122] [ 4] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x426dcf]
+[node007:2160122] [ 5] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z9PAL_Aborti+0x20)[0x155545190020]
+[node007:2160072] [ 4] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x426dcf]
+[node007:2160072] [ 5] /lib64/libc.so.6(__libc_start_main+0xe5)[0x15553fced7e5]
+[node007:2160072] [ 6] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x4262a6]
+[node007:2160072] *** End of error message ***
+/cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z9PAL_Aborti+0x20)[0x155545190020]
+[node007:2160119] [ 4] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x426dcf]
+[node007:2160119] [ 5] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z9PAL_Aborti+0x20)[0x155545190020]
+[node007:2160058] [ 4] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x426dcf]
+[node007:2160058] [ 5] /lib64/libc.so.6(__libc_start_main+0xe5)[0x15553fced7e5]
+[node007:2160058] [ 6] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x4262a6]
+[node007:2160058] *** End of error message ***
+/cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z9PAL_Aborti+0x20)[0x155545190020]
+[node007:2160071] [ 4] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x426dcf]
+[node007:2160071] [ 5] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z9PAL_Aborti+0x20)[0x155545190020]
+[node007:2160069] [ 4] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x426dcf]
+[node007:2160069] [ 5] /lib64/libc.so.6(__libc_start_main+0xe5)[0x15553fced7e5]
+[node007:2160069] [ 6] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z9PAL_Aborti+0x20)[0x155545190020]
+[node007:2160070] [ 4] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x426dcf]
+[node007:2160070] [ 5] /lib64/libc.so.6(__libc_start_main+0xe5)[0x15553fced7e5]
+[node007:2160070] [ 6] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x4262a6]
+[node007:2160070] *** End of error message ***
+/cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z9PAL_Aborti+0x20)[0x155545190020]
+[node007:2160082] [ 4] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x426dcf]
+[node007:2160082] [ 5] /lib64/libc.so.6(__libc_start_main+0xe5)[0x15553fced7e5]
+[node007:2160082] [ 6] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x4262a6]
+[node007:2160082] *** End of error message ***
+/lib64/libc.so.6(__libc_start_main+0xe5)[0x15553fced7e5]
+[node007:2160121] [ 6] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x4262a6]
+[node007:2160121] *** End of error message ***
+/lib64/libc.so.6(__libc_start_main+0xe5)[0x15553fced7e5]
+[node007:2160084] [ 6] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x4262a6]
+[node007:2160084] *** End of error message ***
+/cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z9PAL_Aborti+0x20)[0x155545190020]
+[node007:2160097] [ 4] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x426dcf]
+[node007:2160097] [ 5] /lib64/libc.so.6(__libc_start_main+0xe5)[0x15553fced7e5]
+[node007:2160097] [ 6] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x4262a6]
+/cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z9PAL_Aborti+0x20)[0x155545190020]
+[node007:2160109] [ 4] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x426dcf]
+[node007:2160109] [ 5] /lib64/libc.so.6(__libc_start_main+0xe5)[0x15553fced7e5]
+[node007:2160109] [ 6] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x4262a6]
+[node007:2160109] *** End of error message ***
+/cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z9PAL_Aborti+0x20)[0x155545190020]
+[node007:2160105] [ 4] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x426dcf]
+[node007:2160105] [ 5] /lib64/libc.so.6(__libc_start_main+0xe5)[0x15553fced7e5]
+[node007:2160105] [ 6] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x4262a6]
+[node007:2160105] *** End of error message ***
+/cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z9PAL_Aborti+0x20)[0x155545190020]
+[node007:2160112] [ 4] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x426dcf]
+[node007:2160112] [ 5] /lib64/libc.so.6(__libc_start_main+0xe5)[0x15553fced7e5]
+[node007:2160112] [ 6] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x4262a6]
+[node007:2160112] *** End of error message ***
+/cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z9PAL_Aborti+0x20)[0x155545190020]
+[node007:2160115] [ 4] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x426dcf]
+[node007:2160115] [ 5] /lib64/libc.so.6(__libc_start_main+0xe5)[0x15553fced7e5]
+[node007:2160115] [ 6] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x4262a6]
+[node007:2160115] *** End of error message ***
+/cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z9PAL_Aborti+0x20)[0x155545190020]
+[node007:2160123] [ 4] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x426dcf]
+[node007:2160123] [ 5] /lib64/libc.so.6(__libc_start_main+0xe5)[0x15553fced7e5]
+[node007:2160123] [ 6] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x4262a6]
+[node007:2160123] *** End of error message ***
+/lib64/libc.so.6(__libc_start_main+0xe5)[0x15553fced7e5]
+[node007:2160081] [ 6] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x4262a6]
+[node007:2160081] *** End of error message ***
+/lib64/libc.so.6(__libc_start_main+0xe5)[0x15553fced7e5]
+[node007:2160122] [ 6] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x4262a6]
+[node007:2160122] *** End of error message ***
+/lib64/libc.so.6(__libc_start_main+0xe5)[0x15553fced7e5]
+[node007:2160119] [ 6] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x4262a6]
+[node007:2160119] *** End of error message ***
+/cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z9PAL_Aborti+0x20)[0x155545190020]
+[node007:2160068] [ 4] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x426dcf]
+[node007:2160068] [ 5] /lib64/libc.so.6(__libc_start_main+0xe5)[0x15553fced7e5]
+[node007:2160068] [ 6] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x4262a6]
+[node007:2160068] *** End of error message ***
+/lib64/libc.so.6(__libc_start_main+0xe5)[0x15553fced7e5]
+[node007:2160071] [ 6] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x4262a6]
+[node007:2160071] *** End of error message ***
+/cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x4262a6]
+[node007:2160069] *** End of error message ***
+/cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z9PAL_Aborti+0x20)[0x155545190020]
+[node007:2160080] [ 4] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x426dcf]
+[node007:2160080] [ 5] /lib64/libc.so.6(__libc_start_main+0xe5)[0x15553fced7e5]
+[node007:2160080] [ 6] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x4262a6]
+[node007:2160080] *** End of error message ***
+[node007:2160097] *** End of error message ***
+/cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z9PAL_Aborti+0x20)[0x155545190020]
+[node007:2160126] [ 4] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x426dcf]
+[node007:2160126] [ 5] /lib64/libc.so.6(__libc_start_main+0xe5)[0x15553fced7e5]
+[node007:2160126] [ 6] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x4262a6]
+[node007:2160126] *** End of error message ***
+/cm/shared/apps/ORCA/6.1.0_shared_ompi418/lib/liborca_tools_6_1_0_avx2_mpi.so.6(_Z9PAL_Aborti+0x20)[0x155545190020]
+[node007:2160057] [ 4] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x426dcf]
+[node007:2160057] [ 5] /lib64/libc.so.6(__libc_start_main+0xe5)[0x15553fced7e5]
+[node007:2160057] [ 6] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x4262a6]
+[node007:2160057] *** End of error message ***
+[node007:2160124] [ 4] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x426dcf]
+[node007:2160124] [ 5] /lib64/libc.so.6(__libc_start_main+0xe5)[0x15553fced7e5]
+[node007:2160124] [ 6] /cm/shared/apps/ORCA/6.1.0_shared_ompi418/orca_leanscf_mpi[0x4262a6]
+[node007:2160124] *** End of error message ***
+--------------------------------------------------------------------------
+Primary job  terminated normally, but 1 process returned
+a non-zero exit code. Per user-direction, the job has been aborted.
+--------------------------------------------------------------------------
+--------------------------------------------------------------------------
+mpirun noticed that process rank 9 with PID 2160070 on node node007 exited on signal 6 (Aborted).
+--------------------------------------------------------------------------
+[file orca_tools/qcmsg.cpp, line 394]: 
+  .... aborting the run
+
+real 2193.33
+user 2027.57
+sys 94.72
+rm: cannot remove '/storage/nas_scr/ys0704/slurm_661955/slurm-*': No such file or directory
+rm: cannot remove '/storage/nas_scr/ys0704/CHE/urea/interlayer_4ions/interlayer_2/10_NH2CONH2/01-opt-freq/17.test/slurm_661955': No such file or directory
